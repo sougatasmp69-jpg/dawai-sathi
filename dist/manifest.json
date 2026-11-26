@@ -1,0 +1,21 @@
+{
+  "name": "DawaiSathi (दवाई साथी)",
+  "short_name": "DawaiSathi",
+  "description": "Accessible Medicine Helper & Condition Guide for Elderly Patients",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFDF9",
+  "theme_color": "#15803D",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

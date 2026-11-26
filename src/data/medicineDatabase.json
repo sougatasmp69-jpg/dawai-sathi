@@ -1,0 +1,1598 @@
+{
+  "conditions": [
+    {
+      "id": "fever",
+      "body_part": "body",
+      "icon": "🌡️",
+      "name_en": "Fever",
+      "name_hi": "बुखार",
+      "summary_en": "Higher than normal body temperature, often accompanied by chills, sweating, and weakness.",
+      "summary_hi": "शरीर का तापमान सामान्य से अधिक होना, साथ में ठंड लगना, पसीना आना और कमजोरी महसूस होना।",
+      "red_flags_en": [
+        "Temperature above 103°F (39.4°C) or fever lasting more than 3 days",
+        "Severe headache with stiff neck or sensitivity to bright light",
+        "Confusion, extreme drowsiness, or trouble waking up",
+        "Difficulty breathing or chest pain"
+      ],
+      "red_flags_hi": [
+        "तापमान 103°F (39.4°C) से अधिक होना या बुखार 3 दिनों से अधिक रहना",
+        "गर्दन में अकड़न के साथ तेज सिरदर्द या रोशनी से परेशानी",
+        "बेहोशी, अत्यधिक सुस्ती या उठने में असमर्थता",
+        "सांस लेने में भारी कठिनाई या सीने में दर्द"
+      ],
+      "home_care_en": [
+        "Drink plenty of fluids: warm water, clear broths, coconut water, or ORS.",
+        "Rest in a well-ventilated room with light cotton clothing.",
+        "Apply lukewarm water sponge on forehead, armpits, and neck to lower temperature safely."
+      ],
+      "home_care_hi": [
+        "खूब सारा तरल पदार्थ पिएं: हल्का गुनगुना पानी, दाल का पानी, नारियल पानी या ओआरएस।",
+        "हवादार कमरे में आराम करें और हल्के सूती कपड़े पहनें।",
+        "माठे, कांख और गर्दन पर सामान्य तापमान के पानी की गीली पट्टी रखें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Antipyretics & Analgesics (Fever & Pain reducers)",
+          "class_name_hi": "बुखार और दर्द निवारक दवाएं",
+          "medicines": ["paracetamol-650", "ibuprofen-400"]
+        }
+      ]
+    },
+    {
+      "id": "cough-cold",
+      "body_part": "chest",
+      "icon": "🤧",
+      "name_en": "Cold, Cough & Sore Throat",
+      "name_hi": "सर्दी, खांसी और गले में खराश",
+      "summary_en": "Runny or blocked nose, sneezing, scratchy throat, and dry or phlegm cough.",
+      "summary_hi": "नाक बहना या बंद होना, छींकें, गले में खराश और सूखी या बलगम वाली खांसी।",
+      "red_flags_en": [
+        "Coughing up blood or rust-colored phlegm",
+        "Shortness of breath or high-pitched wheezing",
+        "Cough persisting for more than 2 weeks",
+        "High fever with severe chills and chest discomfort"
+      ],
+      "red_flags_hi": [
+        "खांसी में खून या गहरा बलगम आना",
+        "सांस फूलना या सांस लेते समय सीटी जैसी आवाज आना",
+        "खांसी 2 सप्ताह से अधिक समय तक लगातार रहना",
+        "तेज बुखार और सीने में दर्द या भारीपन"
+      ],
+      "home_care_en": [
+        "Inhale steam with a towel over head twice daily.",
+        "Gargle with warm salt water 3 times a day for throat soothing.",
+        "Drink warm ginger-tulsi tea with honey (avoid honey in diabetics)."
+      ],
+      "home_care_hi": [
+        "दिन में दो बार भाप (स्टीम) लें।",
+        "दिन में 3 बार हल्के गुनगुने नमक के पानी से गरारे करें।",
+        "अदरक और तुलसी का काढ़ा पिएं (डायबिटीज वाले बिना शहद के लें)।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Antihistamines (For sneezing & runny nose)",
+          "class_name_hi": "एंटीहिस्टामाइन (छींक और बहती नाक के लिए)",
+          "medicines": ["cetirizine-10", "levocetirizine-5"]
+        },
+        {
+          "class_name_en": "Cough Syrups & Expectorants",
+          "class_name_hi": "खांसी की दवाई और सिरप",
+          "medicines": ["dextromethorphan-syrup", "ambroxol-syrup"]
+        }
+      ]
+    },
+    {
+      "id": "diabetes",
+      "body_part": "body",
+      "icon": "🍬",
+      "name_en": "Type 2 Diabetes (High Blood Sugar)",
+      "name_hi": "डायबिटीज (शुगर)",
+      "summary_en": "Metabolic condition where blood glucose levels stay elevated above safe thresholds.",
+      "summary_hi": "रक्त में शर्करा (ग्लूकोज) का स्तर सामान्य से अधिक रहना, जिससे थकान और प्यास बढ़ती है।",
+      "red_flags_en": [
+        "Sudden shakiness, cold sweat, rapid heartbeat, dizziness (Hypoglycemia / low sugar below 70 mg/dL)",
+        "Fruity breath, nausea, extreme vomiting, and confusion (Ketoacidosis danger)",
+        "Non-healing foot ulcers, cuts, or blackening of toes",
+        "Sudden blurry vision or darkening of eyes"
+      ],
+      "red_flags_hi": [
+        "अचानक कंपकंपी, ठंडा पसीना, तेज धड़कन, चक्कर (लो शुगर 70 से कम - तुरंत मीठा लें)",
+        "सांस से मीठी बदबू, उल्टी, चक्कर और बेहोशी का अहसास",
+        "पैरों में घाव जो ठीक न हो रहा हो या पैर के अंगूठे का काला पड़ना",
+        "आंखों के आगे अचानक धुंधलापन आना"
+      ],
+      "home_care_en": [
+        "Eat fixed meals on time; never skip meals after taking diabetes pills.",
+        "Inspect your feet daily for cuts, blisters, and dry skin.",
+        "Always carry 3 hard sugar candies in your pocket for sudden low-sugar episodes."
+      ],
+      "home_care_hi": [
+        "निश्चित समय पर भोजन करें; दवा लेने के बाद खाना कभी न छोड़ें।",
+        "पैरों की रोजाना जांच करें कि कहीं कट, छाले या घाव तो नहीं हैं।",
+        "लो शुगर की आपात स्थिति के लिए जेब में हमेशा 3 मीठी टॉफी या ग्लूकोज रखें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Biguanides (Improves insulin sensitivity)",
+          "class_name_hi": "इंसुलिन संवेदनशीलता बढ़ाने वाली दवाएं",
+          "medicines": ["metformin-500"]
+        },
+        {
+          "class_name_en": "Sulfonylureas (Stimulates insulin release)",
+          "class_name_hi": "इंसुलिन स्राव बढ़ाने वाली दवाएं",
+          "medicines": ["glimepiride-1"]
+        },
+        {
+          "class_name_en": "DPP-4 Inhibitors",
+          "class_name_hi": "डीपीपी-4 इनहिबिटर्स",
+          "medicines": ["teneligliptin-20"]
+        }
+      ]
+    },
+    {
+      "id": "hypertension",
+      "body_part": "chest",
+      "icon": "🩸",
+      "name_en": "High Blood Pressure (Hypertension)",
+      "name_hi": "उच्च रक्तचाप (हाई बीपी)",
+      "summary_en": "Force of blood against artery walls is chronically too high, stressing the heart and brain.",
+      "summary_hi": "धमनियों में रक्त का दबाव सामान्य से ज्यादा होना, जिससे दिल और दिमाग पर दबाव पड़ता है।",
+      "red_flags_en": [
+        "Systolic reading over 180 mmHg or diastolic over 110 mmHg with headache or blurred vision",
+        "Chest tightness, crushing pressure, or pain radiating to left arm or jaw",
+        "Sudden facial drooping, arm weakness, or slurred speech (Stroke warning)",
+        "Sudden severe breathlessness while lying flat"
+      ],
+      "red_flags_hi": [
+        "बीपी 180/110 से ऊपर जाना और साथ में सिरदर्द या आंखों में धुंधलापन",
+        "सीने में भारी दबाव, खिंचाव या बाएं हाथ/जबड़े में दर्द",
+        "चेहरा एक तरफ झुकना, हाथ में कमजोरी या आवाज लड़खड़ाना (लकवा/स्ट्रोक)",
+        "सीधे लेटने पर अचानक सांस फूलना"
+      ],
+      "home_care_en": [
+        "Limit sodium/salt intake: avoid papads, pickles, packaged namkeen, and canned soups.",
+        "Engage in gentle 20-30 minute daily walking.",
+        "Practice deep slow breathing for 10 minutes every morning."
+      ],
+      "home_care_hi": [
+        "नमक की मात्रा कम करें: पापड़, अचार, नमकीन और पैकेटबंद खाद्य पदार्थों से बचें।",
+        "प्रतिदिन 20-30 मिनट हल्का टहलें।",
+        "रोज सुबह 10 मिनट शांत बैठकर धीमी और गहरी सांस लें (प्राणायाम)।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Calcium Channel Blockers",
+          "class_name_hi": "कैल्शियम चैनल ब्लॉकर्स",
+          "medicines": ["amlodipine-5"]
+        },
+        {
+          "class_name_en": "Angiotensin Receptor Blockers (ARBs)",
+          "class_name_hi": "एंजियोटेंसिन रिसेप्टर ब्लॉकर्स (ARBs)",
+          "medicines": ["telmisartan-40", "losartan-50"]
+        },
+        {
+          "class_name_en": "Beta Blockers",
+          "class_name_hi": "बीटा ब्लॉकर्स",
+          "medicines": ["metoprolol-25", "atenolol-50"]
+        }
+      ]
+    },
+    {
+      "id": "acidity-gerd",
+      "body_part": "stomach",
+      "icon": "🔥",
+      "name_en": "Acidity, Heartburn & GERD",
+      "name_hi": "एसिडिटी और सीने में जलन",
+      "summary_en": "Stomach acid flowing back into the food pipe, causing burning pain, sour burps, and nausea.",
+      "summary_hi": "पेट का तेजाब भोजन नली में वापस आना, जिससे सीने में जलन, खट्टी डकारें और भारीपन होता है।",
+      "red_flags_en": [
+        "Difficulty or pain while swallowing solid food",
+        "Vomiting black coffee-ground material or fresh blood",
+        "Unexplained rapid weight loss",
+        "Burning chest pain radiating to back or neck with cold sweating (rule out heart attack!)"
+      ],
+      "red_flags_hi": [
+        "खाना निगलने में दर्द या गले में खाना अटकना",
+        "उल्टी में खून या काले रंग का पदार्थ आना",
+        "बिना किसी कारण के तेजी से वजन कम होना",
+        "सीने की जलन के साथ पसीना आना और बाएं हाथ में दर्द (तुरंत दिल की जांच कराएं)"
+      ],
+      "home_care_en": [
+        "Eat smaller, frequent meals instead of heavy dinners.",
+        "Do not lie down immediately after eating; wait at least 2 hours.",
+        "Elevate your head 6 inches with a firm wedge pillow while sleeping.",
+        "Avoid late night spicy, deep-fried snacks, caffeine, and tobacco."
+      ],
+      "home_care_hi": [
+        "एक बार में ज्यादा खाने की जगह थोड़ा-थोड़ा करके खाएं।",
+        "खाना खाने के तुरंत बाद न लेटें; कम से कम 2 घंटे का अंतर रखें।",
+        "सोते समय सिर को तकिए की मदद से 5-6 इंच ऊंचा रखें।",
+        "रात में मिर्च-मसालेदार, तला-भुना खाना, चाय-कॉफी और तंबाकू से बचें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Proton Pump Inhibitors (PPIs - morning empty stomach)",
+          "class_name_hi": "प्रोटॉन पंप इनहिबिटर्स (सुबह खाली पेट लेने वाली दवा)",
+          "medicines": ["pantoprazole-40", "omeprazole-20", "rabeprazole-20"]
+        },
+        {
+          "class_name_en": "Liquid Antacids (Rapid relief)",
+          "class_name_hi": "एंटासिड सिरप (तुरंत आराम के लिए)",
+          "medicines": ["antacid-gel"]
+        }
+      ]
+    },
+    {
+      "id": "constipation",
+      "body_part": "stomach",
+      "icon": "🚽",
+      "name_en": "Constipation",
+      "name_hi": "कब्ज (पेट साफ न होना)",
+      "summary_en": "Infrequent bowel movements, difficulty passing stools, hard dry stools, and feeling of incomplete emptying.",
+      "summary_hi": "शौच में कठिनाई, सूखा और कड़ा मल, तथा पेट पूरी तरह साफ न होने का भारीपन।",
+      "red_flags_en": [
+        "Bright red or maroon blood coating the stool or in the toilet pan",
+        "Severe cramping abdominal pain with inability to pass gas or stool for over 4 days",
+        "Unexplained vomiting with swollen, rigid abdomen",
+        "Sudden alternation between severe diarrhea and constipation in elderly"
+      ],
+      "red_flags_hi": [
+        "मल के साथ लाल खून आना",
+        "पेट में असहनीय मरोड़ और 4 दिनों से गैस या मल पास न होना",
+        "पेट का फूल जाना और साथ में उल्टी होना",
+        "बुजुर्गों में अचानक दस्त और कब्ज का बार-बार बदलना"
+      ],
+      "home_care_en": [
+        "Drink 8-10 glasses of warm water throughout the day.",
+        "Eat fiber-rich foods: papaya, soaked prunes, oats, green vegetables, and whole grains.",
+        "Do not suppress the urge to use the restroom, especially after breakfast."
+      ],
+      "home_care_hi": [
+        "दिन भर में 8 से 10 गिलास गुनगुना पानी पिएं।",
+        "फाइबर युक्त आहार लें: पपीता, दलिया, हरी पत्तेदार सब्जियां और भीगी मुनक्का।",
+        "शौच की इच्छा होने पर रोकें नहीं, विशेषकर सुबह नाश्ते के बाद।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Bulk-Forming Laxatives (Natural fiber)",
+          "class_name_hi": "प्राकृतिक फाइबर और ईसबगोल",
+          "medicines": ["isabgol-husk"]
+        },
+        {
+          "class_name_en": "Osmotic Laxative Syrups",
+          "class_name_hi": "ऑस्मोटिक लैक्सेटिव सिरप",
+          "medicines": ["lactulose-syrup"]
+        },
+        {
+          "class_name_en": "Stimulant Laxatives (Short term only)",
+          "class_name_hi": "स्टिमुलेंट लैक्सेटिव (केवल कम समय के लिए)",
+          "medicines": ["bisacodyl-5"]
+        }
+      ]
+    },
+    {
+      "id": "joint-pain",
+      "body_part": "joints",
+      "icon": "🦴",
+      "name_en": "Osteoarthritis & Joint Pain",
+      "name_hi": "जोड़ों का दर्द और गठिया",
+      "summary_en": "Stiffness, grinding sensation, and aching pain in knees, hips, hands, or lower spine.",
+      "summary_hi": "घुटनों, कूल्हों या कमर के जोड़ों में जकड़न, सूजन और चलने-फिरने में दर्द।",
+      "red_flags_en": [
+        "Joint is hot to touch, intensely red, and suddenly swollen (Possible septic arthritis or gout)",
+        "Inability to bear any weight on the leg after a slip or fall (Suspect hip or knee fracture!)",
+        "Numbness, tingling, or loss of bowel/bladder control with back pain",
+        "Unexplained fever alongside joint swelling"
+      ],
+      "red_flags_hi": [
+        "जोड़ का अत्यधिक लाल, छूने में गर्म और अचानक बहुत सूज जाना",
+        "गिरने या फिसलने के बाद पैर पर बिल्कुल वजन न दे पाना (हड्डी टूटने का खतरा)",
+        "पीठ दर्द के साथ पैरों में सुन्नपन या पेशाब पर नियंत्रण खोना",
+        "जोड़ों की सूजन के साथ तेज बुखार"
+      ],
+      "home_care_en": [
+        "Apply warm water compress or hot water bag for 15 minutes morning and evening.",
+        "Use low-impact gentle joint movements (ankle pumps, seated knee extensions).",
+        "Wear cushioned, non-slip footwear to protect knees from shock."
+      ],
+      "home_care_hi": [
+        "सुबह और शाम 15 मिनट गर्म पानी की थैली से जोड़ों की सिकाई करें।",
+        "कुर्सी पर बैठकर पैरों को हल्का हिलाने वाले हल्के व्यायाम करें।",
+        "मुलायम तलवे वाले और बिना फिसलने वाले जूते/चप्पल पहनें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Topical Pain Relief Gels (Safest for elderly)",
+          "class_name_hi": "दर्द निवारक जेल (बुजुर्गों के लिए सबसे सुरक्षित)",
+          "medicines": ["diclofenac-gel"]
+        },
+        {
+          "class_name_en": "Oral Pain Relievers (Low dose, food safe)",
+          "class_name_hi": "दर्द निवारक गोलियां (सावधानी से लें)",
+          "medicines": ["paracetamol-650", "ibuprofen-400"]
+        },
+        {
+          "class_name_en": "Bone & Joint Supplements",
+          "class_name_hi": "हड्डी और जोड़ों के सप्लीमेंट्स",
+          "medicines": ["calcium-d3"]
+        }
+      ]
+    },
+    {
+      "id": "headache",
+      "body_part": "head",
+      "icon": "🤕",
+      "name_en": "Headache & Migraine",
+      "name_hi": "सिरदर्द और माइग्रेन",
+      "summary_en": "Throbbing, aching, or tension pain in the forehead, temples, or back of the head.",
+      "summary_hi": "माथे, कनपटी या सिर के पिछले हिस्से में भारीपन, खिंचाव या धड़कने जैसा दर्द।",
+      "red_flags_en": [
+        "Thunderclap headache: sudden worst headache of your life peaking in seconds",
+        "Headache following a head injury, fall, or bump (Subdural bleed in elderly)",
+        "Headache with blurred vision, speech slurring, or weakness on one side of face",
+        "Pain localized to one temple with tenderness while brushing hair (Temporal arteritis)"
+      ],
+      "red_flags_hi": [
+        "बिजली के झटके जैसा अचानक असहनीय सिरदर्द जो पहले कभी न हुआ हो",
+        "सिर पर चोट लगने या गिरने के बाद शुरू हुआ सिरदर्द",
+        "सिरदर्द के साथ धुंधला दिखना, आवाज लड़खड़ाना या एक तरफ कमजोरी",
+        "कनपटी की नस में तेज दर्द और छूने पर दर्द होना"
+      ],
+      "home_care_en": [
+        "Rest in a quiet, dark, cool room with eyes closed.",
+        "Place a cool, damp cloth across your forehead.",
+        "Sip 2 glasses of water to rule out dehydration."
+      ],
+      "home_care_hi": [
+        "शांत और अंधेरे कमरे में आंखें बंद करके आराम करें।",
+        "माथे पर ठंडे पानी की पट्टी रखें।",
+        "पानी की कमी दूर करने के लिए धीरे-धीरे 2 गिलास पानी पिएं।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Simple Analgesics (Safe first choice)",
+          "class_name_hi": "सामान्य दर्द निवारक",
+          "medicines": ["paracetamol-650"]
+        }
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "body_part": "stomach",
+      "icon": "💧",
+      "name_en": "Diarrhea & Loose Motions",
+      "name_hi": "दस्त और पेट खराब",
+      "summary_en": "Frequent loose or watery stools, stomach cramps, and rapid loss of fluids and salts.",
+      "summary_hi": "बार-बार पानी जैसे पतले दस्त होना, पेट में मरोड़ और शरीर में पानी व नमक की कमी होना।",
+      "red_flags_en": [
+        "Signs of severe dehydration: sunken eyes, dry tongue, little or dark urine, fainting when standing",
+        "Stools contain dark black tarry blood or bright red clots",
+        "High fever with severe continuous lower abdominal pain",
+        "Diarrhea lasting over 48 hours without any improvement"
+      ],
+      "red_flags_hi": [
+        "गंभीर निर्जलीकरण: धंसी हुई आंखें, सूखी जीभ, पेशाब बंद होना या खड़े होने पर चक्कर आना",
+        "मल में खून या कालापन दिखना",
+        "तेज बुखार और पेट के निचले हिस्से में लगातार तेज दर्द",
+        "48 घंटे बाद भी दस्त में कोई सुधार न होना"
+      ],
+      "home_care_en": [
+        "Primary goal is hydration: drink 1 glass of prepared ORS solution after every loose stool.",
+        "Consume light foods: rice gruel (khichdi), curd, banana, and boiled potatoes.",
+        "Avoid milk, fatty gravies, sugary sodas, and raw salads until healed."
+      ],
+      "home_care_hi": [
+        "सबसे जरूरी: हर बार दस्त के बाद 1 गिलास ओआरएस (ORS) का घोल घूंट-घूंट पिएं।",
+        "हल्का खाना लें: मूंग दाल की पतली खिचड़ी, ताजा दही, केला और उबला आलू।",
+        "दूध, तला-भुना, कोल्ड ड्रिंक और कच्चा सलाद बिल्कुल न खाएं।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Oral Rehydration (Most vital)",
+          "class_name_hi": "ओआरएस और जीवनरक्षक घोल",
+          "medicines": ["ors-packet"]
+        },
+        {
+          "class_name_en": "Anti-Motility Agents (Doctor advice only)",
+          "class_name_hi": "दस्त रोकने की दवा (केवल आवश्यकता पड़ने पर)",
+          "medicines": ["loperamide-2", "racecadotril-100"]
+        }
+      ]
+    },
+    {
+      "id": "asthma-breathlessness",
+      "body_part": "chest",
+      "icon": "🫁",
+      "name_en": "Asthma & Breathlessness",
+      "name_hi": "दमा और सांस फूलना",
+      "summary_en": "Airways narrow and swell, causing whistling wheeze, chest tightness, and gasping for air.",
+      "summary_hi": "श्वासनली में सूजन और संकुचन, जिससे सांस लेते समय सीटी बजना और दम घुटना होता है।",
+      "red_flags_en": [
+        "Lips, tongue, or fingertips turning blue or pale gray",
+        "Unable to speak full sentences in one breath; gasping between words",
+        "Rescue inhaler does not provide relief after 4-6 puffs",
+        "Chest muscles sinking deeply into ribs with every breath"
+      ],
+      "red_flags_hi": [
+        "होंठ, जीभ या उंगलियों के नाखून नीले या भूरे पड़ना",
+        "एक सांस में पूरा वाक्य न बोल पाना; हर शब्द पर सांस टूटना",
+        "इन्हेलर लेने के बाद भी सांस न आना",
+        "सांस लेते समय पसलियों का अंदर की ओर खिंचना"
+      ],
+      "home_care_en": [
+        "Sit upright leaning slightly forward with hands on knees (tripod position).",
+        "Keep away from smoke, dust, incense sticks, mosquito coils, and cold air.",
+        "Take deep pursed-lip breaths: inhale through nose, exhale slowly through puckered lips."
+      ],
+      "home_care_hi": [
+        "कुर्सी पर सीधे बैठें और थोड़ा आगे झुकें (घुटनों पर हाथ रखकर)।",
+        "धुआं, धूल, अगरबत्ती, मच्छर की अगरबत्ती और ठंडी हवा से दूर रहें।",
+        "नाक से सांस लें और होंठ सिकोड़कर धीरे-धीरे मुंह से सांस छोड़ें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Fast-acting Bronchodilators (Rescue)",
+          "class_name_hi": "त्वरित राहत वाले इनहेलर",
+          "medicines": ["salbutamol-inhaler"]
+        },
+        {
+          "class_name_en": "Inhaled Corticosteroids (Controller)",
+          "class_name_hi": "दैनिक नियंत्रक इनहेलर",
+          "medicines": ["budesonide-inhaler"]
+        }
+      ]
+    },
+    {
+      "id": "cholesterol",
+      "body_part": "chest",
+      "icon": "🫀",
+      "name_en": "High Cholesterol",
+      "name_hi": "हाई कोलेस्ट्रॉल (खून में चर्बी)",
+      "summary_en": "Excess fat and plaque circulating in the blood, increasing risk of coronary artery disease.",
+      "summary_hi": "रक्त में वसा की मात्रा बढ़ना, जिससे नसों में रुकावट और दिल के दौरे का खतरा बढ़ता है।",
+      "red_flags_en": [
+        "Chest heaviness or squeezing pain on walking or climbing stairs (Angina)",
+        "Sudden weakness or loss of coordination in arms or legs",
+        "Sudden loss of vision in one eye or transient graying out",
+        "Calf pain and cramping while walking short distances (Peripheral artery disease)"
+      ],
+      "red_flags_hi": [
+        "चलने या सीढ़ी चढ़ने पर सीने में भारीपन या दर्द (एंजाइना)",
+        "हाथ या पैर में अचानक कमजोरी या संतुलन खोना",
+        "एक आंख की रोशनी अचानक कुछ देर के लिए चली जाना",
+        "थोड़ा चलने पर पिंडलियों में असहनीय दर्द होना"
+      ],
+      "home_care_en": [
+        "Replace butter, ghee, and vanaspati with moderate cold-pressed mustard, olive, or groundnut oil.",
+        "Eat a handful of unroasted walnuts and almonds daily.",
+        "Include soluble fiber like oats, beans, fenugreek seeds (methi), and apples."
+      ],
+      "home_care_hi": [
+        "डालडा और अत्यधिक मक्खन से बचें; सीमित मात्रा में सरसों या मूंगफली का तेल इस्तेमाल करें।",
+        "रोजाना थोड़े अखरोट और बादाम खाएं।",
+        "ओट्स, मेथी दाना और हरी सब्जियों का अधिक सेवन करें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Statins (HMG-CoA Reductase Inhibitors - take at night)",
+          "class_name_hi": "स्टेटिन्स (रात को ली जाने वाली दवा)",
+          "medicines": ["atorvastatin-10", "rosuvastatin-10"]
+        }
+      ]
+    },
+    {
+      "id": "insomnia",
+      "body_part": "head",
+      "icon": "🌙",
+      "name_en": "Insomnia & Sleep Issues",
+      "name_hi": "अनिद्रा (नींद न आना)",
+      "summary_en": "Trouble falling asleep, waking frequently at night, or waking too early with daytime exhaustion.",
+      "summary_hi": "रात में समय पर नींद न आना, बार-बार आंख खुलना और सुबह सुस्ती व चिड़चिड़ापन महसूस होना।",
+      "red_flags_en": [
+        "Loud snoring punctuated by choking or gasping episodes (Sleep Apnea)",
+        "Severe daytime sleep attacks while eating, standing, or walking",
+        "Severe hallucinations or confusion upon waking",
+        "Depression with feelings of despair or hopelessness"
+      ],
+      "red_flags_hi": [
+        "तेज खर्राटों के बीच अचानक सांस का रुक जाना या घबराहट से उठना",
+        "दिन में बातचीत करते या खाना खाते समय अचानक सो जाना",
+        "नींद से जागने पर अत्यधिक भ्रम या घबराहट होना",
+        "लगातार गहरा अवसाद या उदासी"
+      ],
+      "home_care_en": [
+        "Keep bedroom dark, quiet, and cool; reserve bed for sleep only.",
+        "Avoid TV, mobile screens, tea, coffee, and nicotine within 4 hours of bedtime.",
+        "Drink a warm cup of milk with a pinch of turmeric and nutmeg before sleeping."
+      ],
+      "home_care_hi": [
+        "कमरे को शांत, अंधेरा और ठंडा रखें।",
+        "सोने से 3 घंटे पहले मोबाइल/टीवी स्क्रीन और चाय-कॉफी से दूर रहें।",
+        "रात को सोने से पहले हल्का गुनगुना हल्दी वाला दूध पिएं।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Gentle Sleep Regulators",
+          "class_name_hi": "प्राकृतिक नींद नियंत्रक",
+          "medicines": ["melatonin-3"]
+        }
+      ]
+    },
+    {
+      "id": "allergy",
+      "body_part": "body",
+      "icon": "🌿",
+      "name_en": "Allergies, Itching & Hives",
+      "name_hi": "एलर्जी, खुजली और पित्ती",
+      "summary_en": "Histamine reaction causing red itchy skin welts, watery eyes, sneezing, or contact irritation.",
+      "summary_hi": "त्वचा पर लाल चकत्ते (पित्ती), खुजली, आंखों से पानी आना या किसी चीज से एलर्जी होना।",
+      "red_flags_en": [
+        "Swelling of the tongue, lips, face, or throat causing difficulty swallowing or breathing (Anaphylaxis - call 112 immediately!)",
+        "Rapid drop in blood pressure with dizziness, fainting, and weak pulse",
+        "Widespread blistering or skin peeling after starting a new medication",
+        "High fever accompanying red skin rash"
+      ],
+      "red_flags_hi": [
+        "होंठ, जीभ, चेहरे या गले में सूजन जिससे सांस लेने में रुकावट हो (आपातकालीन खतरा!)",
+        "अचानक चक्कर आकर गिर पड़ना और नब्ज कमजोर होना",
+        "किसी नई दवा के बाद त्वचा पर बड़े फफोले या त्वचा का छिलना",
+        "दाने निकलने के साथ तेज बुखार होना"
+      ],
+      "home_care_en": [
+        "Apply calamine lotion or cold ice cloth to itchy areas to soothe burning.",
+        "Bathe with mild fragrance-free glycerin soap and lukewarm water.",
+        "Wear loose, soft cotton garments; avoid synthetic wool directly on skin."
+      ],
+      "home_care_hi": [
+        "खुजली वाली जगह पर कैलामाइन लोशन या ठंडे पानी की पट्टी लगाएं।",
+        "बिना खुशबू वाले हल्के साबुन और गुनगुने पानी से नहाएं।",
+        "ढीले और सूती कपड़े पहनें; सिंथेटिक कपड़ों से बचें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Non-sedating Antihistamines",
+          "class_name_hi": "एंटी-एलर्जी दवाइयां",
+          "medicines": ["cetirizine-10", "fexofenadine-120", "levocetirizine-5"]
+        }
+      ]
+    },
+    {
+      "id": "uti",
+      "body_part": "stomach",
+      "icon": "🚽",
+      "name_en": "Urinary Tract Infection (UTI)",
+      "name_hi": "पेशाब में जलन / यूटीआई",
+      "summary_en": "Bacterial infection causing burning sensation during urination, frequent urge, and pelvic ache.",
+      "summary_hi": "पेशाब करते समय तेज जलन, बार-बार पेशाब आने का अहसास और पेडू में दर्द।",
+      "red_flags_en": [
+        "High fever with severe shaking chills and lower back flank pain (Kidney infection)",
+        "Visible blood in urine turning it pink, red, or cola-colored",
+        "Inability to pass urine despite strong urge (Acute urinary retention)",
+        "Sudden new confusion, delirium, or falling in elderly patients"
+      ],
+      "red_flags_hi": [
+        "कंपकंपी के साथ तेज बुखार और पीठ के निचले हिस्से (किडनी) में दर्द",
+        "पेशाब में लाल या गहरे रंग का खून आना",
+        "तेज इच्छा के बावजूद पेशाब की बूंद भी न निकलना",
+        "बुजुर्गों में अचानक अत्यधिक मानसिक भ्रम या संतुलन बिगड़ना"
+      ],
+      "home_care_en": [
+        "Drink 10-12 glasses of plain clean water to naturally flush bacteria from bladder.",
+        "Do not hold urine for long periods; empty bladder fully.",
+        "Wear breathable cotton undergarments."
+      ],
+      "home_care_hi": [
+        "दिन भर में 10-12 गिलास पानी पिएं ताकि पेशाब के जरिए बैक्टीरिया बाहर निकल सकें।",
+        "पेशाब को कभी भी ज्यादा देर तक रोक कर न रखें।",
+        "साफ और सूती अंतर्वस्त्र पहनें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Antibacterial Agents (Doctor prescribed only)",
+          "class_name_hi": "डॉक्टर द्वारा सुझाई गई एंटीबायोटिक",
+          "medicines": ["nitrofurantoin-100"]
+        }
+      ]
+    },
+    {
+      "id": "indigestion",
+      "body_part": "stomach",
+      "icon": "🥣",
+      "name_en": "Indigestion & Gas Bloating",
+      "name_hi": "अपच, अफारा और पेट गैस",
+      "summary_en": "Fullness in upper abdomen immediately after starting meals, bloating, and excessive gas.",
+      "summary_hi": "खाना खाते ही पेट में भारीपन, गैस का गोला बनना, डकारें और पेट फूलना।",
+      "red_flags_en": [
+        "Constant sharp abdominal pain that prevents walking upright",
+        "Repeated vomiting where no liquids stay down",
+        "Yellowing of skin or whites of the eyes (Jaundice)",
+        "Black sticky tar-like stools"
+      ],
+      "red_flags_hi": [
+        "पेट में लगातार ऐसा दर्द जिससे सीधा खड़ा न हुआ जा सके",
+        "लगातार उल्टियां होना और पानी भी पेट में न रुकना",
+        "आंखों या त्वचा का पीला पड़ना (पीलिया)",
+        "काले रंग का चिपचिपा मल आना"
+      ],
+      "home_care_en": [
+        "Chew food slowly and thoroughly in a relaxed posture.",
+        "Sip warm carom seed (ajwain) and cumin (jeera) water after heavy meals.",
+        "Take a slow 15-minute gentle stroll after lunch and dinner."
+      ],
+      "home_care_hi": [
+        "भोजन को खूब चबा-चबाकर आराम से खाएं।",
+        "खाने के बाद थोड़ा अजवाइन और जीरे का गुनगुना पानी पिएं।",
+        "खाना खाने के बाद 15 मिनट धीरे-धीरे टहलें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Digestive Carminatives & Antacids",
+          "class_name_hi": "गैस और अपच निवारक",
+          "medicines": ["antacid-gel", "domperidone-10"]
+        }
+      ]
+    },
+    {
+      "id": "dry-eyes",
+      "body_part": "head",
+      "icon": "👁️",
+      "name_en": "Dry Eyes & Eye Strain",
+      "name_hi": "आंखों का सूखापन और जलन",
+      "summary_en": "Gritty, burning, stinging feeling in eyes, redness, and sensitivity to wind or bright light.",
+      "summary_hi": "आंखों में किरकिरी जैसा महसूस होना, जलन, लालिमा और धूप या हवा में परेशानी।",
+      "red_flags_en": [
+        "Severe eye pain with nausea or halos around lights (Acute Glaucoma)",
+        "Sudden curtain-like shadow falling across field of vision",
+        "Copious thick green/yellow discharge with eyelids glued shut in the morning",
+        "Penetrating foreign object or chemical splash in eye"
+      ],
+      "red_flags_hi": [
+        "आंख में तेज दर्द के साथ उल्टी आना या रोशनी के चारों ओर घेरे दिखना",
+        "आंखों के आगे अचानक पर्दे जैसा अंधेरा छाना",
+        "आंखों से बहुत ज्यादा पीला या हरा पीप निकलना और पलकें चिपकना",
+        "आंख में कोई नुकीली चीज या केमिकल पड़ना"
+      ],
+      "home_care_en": [
+        "Blink intentionally while reading or watching screens.",
+        "Apply a warm, clean wet cotton pad over closed eyelids for 5 minutes.",
+        "Wear protective sunglasses when stepping outside into sun or wind."
+      ],
+      "home_care_hi": [
+        "पढ़ते या टीवी देखते समय बार-बार पलकें झपकाएं।",
+        "बंद आंखों पर साफ गर्म पानी में भीगी रुई 5 मिनट रखें।",
+        "धूप या तेज हवा में बाहर निकलते समय चश्मा जरूर लगाएं।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Lubricating Artificial Tears",
+          "class_name_hi": "आंखों की चिकनाई वाले ड्रॉप्स",
+          "medicines": ["carboxymethylcellulose-drops"]
+        }
+      ]
+    },
+    {
+      "id": "muscle-sprain",
+      "body_part": "joints",
+      "icon": "🏃",
+      "name_en": "Muscle Sprain & Backache",
+      "name_hi": "मांसपेशियों का खिंचाव और कमर दर्द",
+      "summary_en": "Strained back, shoulder, or neck muscles from awkward bending, lifting, or sleeping posture.",
+      "summary_hi": "गलत तरीके से झुकने, वजन उठाने या सोने की मुद्रा से मांसपेशियों में खिंचाव व दर्द।",
+      "red_flags_en": [
+        "Pain radiating down the back of the leg below the knee with foot drop (Sciatica/nerve compression)",
+        "Loss of control of urine or stool (Cauda equina emergency)",
+        "Back pain accompanied by unexpected fever or chills",
+        "Pain so severe that you cannot turn in bed"
+      ],
+      "red_flags_hi": [
+        "कमर का दर्द पैर के पीछे घुटने के नीचे तक जाना और पैर का सुन्न पड़ना",
+        "पेशाब या मल पर नियंत्रण न रहना (तत्काल डॉक्टर को दिखाएं)",
+        "कमर दर्द के साथ अचानक तेज बुखार आना",
+        "बिस्तर पर करवट भी न बदल पाना"
+      ],
+      "home_care_en": [
+        "Rest on a firm supportive mattress; avoid soft sagging sofas.",
+        "Use ice packs for the first 24 hours, followed by warm compresses.",
+        "Do not lift any objects from the floor with straight legs; bend knees."
+      ],
+      "home_care_hi": [
+        "सख्त और आरामदायक गद्दे पर सोएं; बहुत मुलायम गद्दे से बचें।",
+        "शुरुआती 24 घंटे ठंडी सिकाई करें, उसके बाद गर्म पानी की सिकाई करें।",
+        "नीचे झुककर भारी सामान न उठाएं; घुटने मोड़कर बैठें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Topical Counter-irritants & Gels",
+          "class_name_hi": "दर्द निवारक जेल और मलहम",
+          "medicines": ["diclofenac-gel"]
+        },
+        {
+          "class_name_en": "Mild Pain Relievers",
+          "class_name_hi": "दर्द निवारक गोलियां",
+          "medicines": ["paracetamol-650"]
+        }
+      ]
+    },
+    {
+      "id": "toothache",
+      "body_part": "head",
+      "icon": "🦷",
+      "name_en": "Toothache & Gum Swelling",
+      "name_hi": "दांत और मसूड़ों का दर्द",
+      "summary_en": "Persistent throbbing tooth pain, pain on biting, or swollen red bleeding gums.",
+      "summary_hi": "दांत में तेज टीस, चबाने पर दर्द, या मसूड़ों में सूजन और खून आना।",
+      "red_flags_en": [
+        "Swelling spreading to the jaw, cheek, or neck that makes breathing or swallowing difficult",
+        "High fever with a visibly protruding pus abscess on the gum",
+        "Tooth knocked loose after a fall or bump",
+        "Numbness in the chin or lips"
+      ],
+      "red_flags_hi": [
+        "चेहरे, गाल या गले में सूजन का फैलना जिससे सांस लेने या निगलने में दिक्कत हो",
+        "मसूड़े में मवाद की फुंसी और साथ में तेज बुखार",
+        "गिरने से दांत का हिल जाना या टूट जाना",
+        "होठों या ठोड़ी का सुन्न पड़ जाना"
+      ],
+      "home_care_en": [
+        "Rinse mouth gently with warm salt water after every meal.",
+        "Dab a small drop of clove oil on a cotton swab and touch tender tooth (avoid gums).",
+        "Avoid very cold, very hot, or overly sugary foods."
+      ],
+      "home_care_hi": [
+        "हर बार खाने के बाद गुनगुने नमक के पानी से धीरे-धीरे कुल्ला करें।",
+        "रुई के फाहे पर लौंग के तेल की एक बूंद लगाकर दर्द वाले दांत पर रखें।",
+        "बहुत ठंडा, बहुत गर्म या मीठा खाना खाने से बचें।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Analgesics for Dental Pain",
+          "class_name_hi": "दांत दर्द निवारक दवाएं",
+          "medicines": ["paracetamol-650", "ibuprofen-400"]
+        }
+      ]
+    },
+    {
+      "id": "dehydration",
+      "body_part": "body",
+      "icon": "🥤",
+      "name_en": "Dehydration & Weakness",
+      "name_hi": "पानी की कमी और कमजोरी",
+      "summary_en": "Loss of body water and electrolytes due to heat, low intake, or illness, leading to dizziness.",
+      "summary_hi": "गर्मी या कम पानी पीने से शरीर में पानी और नमक की कमी, जिससे चक्कर और कमजोरी आती है।",
+      "red_flags_en": [
+        "Inability to stay awake, severe confusion, or fainting",
+        "No urine output for more than 10-12 hours",
+        "Rapid, weak pulse with cool clammy hands and feet",
+        "Sunken dry eyes and completely parched mouth"
+      ],
+      "red_flags_hi": [
+        "होश खोना, बहुत ज्यादा भ्रम या बेहोश होकर गिरना",
+        "10-12 घंटे तक बिल्कुल पेशाब न आना",
+        "तेज लेकिन कमजोर नब्ज और हाथ-पैर ठंडे पड़ना",
+        "आंखें अंदर धंस जाना और मुंह बिल्कुल सूख जाना"
+      ],
+      "home_care_en": [
+        "Sip oral rehydration salts (ORS), lemon water with a pinch of salt and sugar, or coconut water.",
+        "Rest in a cool, shaded room under a fan.",
+        "Keep a measured water bottle nearby to track daily intake."
+      ],
+      "home_care_hi": [
+        "ओआरएस का घोल, शिकंजी (हल्का नमक-चीनी) या नारियल पानी धीरे-धीरे पिएं।",
+        "पंखे के नीचे ठंडी और छायादार जगह पर आराम करें।",
+        "पास में पानी की बोतल रखें ताकि पता रहे कि दिन में कितना पानी पिया।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Electrolyte Solutions",
+          "class_name_hi": "इलेक्ट्रोलाइट और ओआरएस",
+          "medicines": ["ors-packet"]
+        }
+      ]
+    },
+    {
+      "id": "vertigo",
+      "body_part": "head",
+      "icon": "🌀",
+      "name_en": "Vertigo & Dizziness",
+      "name_hi": "चक्कर आना और संतुलन बिगड़ना",
+      "summary_en": "Sensation that you or your surroundings are spinning, tilting, or rocking.",
+      "summary_hi": "कमरे या आसपास की चीजों का घूमता हुआ महसूस होना या खड़े होने पर लड़खड़ाहट होना।",
+      "red_flags_en": [
+        "Dizziness with double vision, slurred speech, or weakness in arms/legs (Brainstem stroke)",
+        "Sudden hearing loss in one ear accompanied by severe nausea",
+        "Inability to stand up or walk even a single step without falling",
+        "New, severe headache alongside vertigo"
+      ],
+      "red_flags_hi": [
+        "चक्कर के साथ दो-दो चीजें दिखना, आवाज लड़खड़ाना या हाथ-पैर कमजोर पड़ना",
+        "एक कान से अचानक सुनाई देना बंद हो जाना और बहुत उल्टी आना",
+        "बिना किसी सहारे के एक कदम भी न चल पाना",
+        "चक्कर के साथ बहुत तेज नया सिरदर्द शुरू होना"
+      ],
+      "home_care_en": [
+        "Sit down immediately upon feeling dizzy; do not attempt to walk unaided.",
+        "Keep lighting adequate; avoid walking in pitch-black corridors.",
+        "Change positions slowly: pause for 30 seconds on the edge of the bed before standing."
+      ],
+      "home_care_hi": [
+        "चक्कर आते ही तुरंत किसी कुर्सी या बिस्तर पर बैठ जाएं; अकेले न चलें।",
+        "कमरे और गलियारे में पर्याप्त रोशनी रखें।",
+        "बिस्तर से उठते समय पहले 30 सेकंड किनारे पर बैठें, फिर धीरे से खड़े हों।"
+      ],
+      "medicine_classes": [
+        {
+          "class_name_en": "Vestibular Suppressants (Doctor prescription)",
+          "class_name_hi": "चक्कर रोकने की दवा (डॉक्टर की सलाह पर)",
+          "medicines": ["betahistine-16"]
+        }
+      ]
+    }
+  ],
+  "medicines": [
+    {
+      "id": "paracetamol-650",
+      "name": "Dolo 650 / Crocin 650",
+      "genericName": "Paracetamol (Acetaminophen) 650mg",
+      "strength": "650 mg",
+      "type": "Tablet",
+      "prescriptionRequired": false,
+      "usedFor_en": "Relieves high fever, body aches, headache, toothache, and mild joint pain.",
+      "usedFor_hi": "तेज बुखार, बदन दर्द, सिरदर्द, दांत दर्द और जोड़ों के दर्द में आराम देता है।",
+      "howToTake_en": "Take 1 tablet after meals with a glass of water. Maintain a gap of at least 4 to 6 hours between doses.",
+      "howToTake_hi": "खाना खाने के बाद 1 गोली पानी से लें। दो खुराकों के बीच कम से कम 4 से 6 घंटे का अंतर रखें।",
+      "sideEffects_en": "Generally very safe. Overdose can cause severe, irreversible liver damage. Rare nausea or skin rash.",
+      "sideEffects_hi": "आमतौर पर बहुत सुरक्षित है। अधिक मात्रा लेने से लिवर को नुकसान हो सकता है।",
+      "warnings_en": "Do not take more than 4 tablets (2600mg) in 24 hours. Do not consume alcohol. Do not take with cold syrups containing paracetamol.",
+      "warnings_hi": "24 घंटे में 4 गोली से ज्यादा न लें। शराब बिल्कुल न पिएं। अन्य दवाओं के साथ साल्ट जरूर जांचें।",
+      "missedDose_en": "Take as soon as remembered unless close to the next dose. Never double up.",
+      "missedDose_hi": "याद आने पर लें। अगर अगली खुराक का समय हो गया है तो केवल एक ही गोली लें।"
+    },
+    {
+      "id": "ibuprofen-400",
+      "name": "Brufen 400",
+      "genericName": "Ibuprofen 400mg",
+      "strength": "400 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Anti-inflammatory pain reliever for severe arthritis, muscular swelling, and toothache.",
+      "usedFor_hi": "जोड़ों की सूजन, तेज गठिया दर्द, मांसपेशियों के खिंचाव और दांत दर्द के लिए।",
+      "howToTake_en": "Always take with food or milk to prevent stomach burning. Drink plenty of water.",
+      "howToTake_hi": "हमेशा भोजन या दूध के साथ लें ताकि पेट में जलन न हो। खूब पानी पिएं।",
+      "sideEffects_en": "Stomach ulcers, burning acidity, kidney strain, fluid retention in elderly.",
+      "sideEffects_hi": "पेट में जलन, अल्सर, एसिडिटी, पैरों में सूजन और किडनी पर दबाव पड़ सकता है।",
+      "warnings_en": "Elderly patients with high blood pressure, kidney disease, or stomach ulcers must avoid. Do not combine with Aspirin.",
+      "warnings_hi": "हाई बीपी, किडनी के मरीज या पेट के अल्सर वाले बुजुर्ग इसे न लें। एस्पिरिन के साथ न लें।",
+      "missedDose_en": "Take with your next meal if missed.",
+      "missedDose_hi": "छूट जाने पर अगले भोजन के साथ लें।"
+    },
+    {
+      "id": "metformin-500",
+      "name": "Glycomet 500",
+      "genericName": "Metformin Hydrochloride 500mg",
+      "strength": "500 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Lowers blood glucose in adults with Type 2 Diabetes.",
+      "usedFor_hi": "टाइप-2 डायबिटीज के मरीजों में ब्लड शुगर को नियंत्रित रखने के लिए।",
+      "howToTake_en": "Take with or right after your main meal (breakfast or dinner) to avoid stomach cramps.",
+      "howToTake_hi": "पेट दर्द या गैस से बचने के लिए भोजन (नाश्ते या रात के खाने) के साथ या तुरंत बाद लें।",
+      "sideEffects_en": "Initial bloating, loose stool, metallic taste, nausea during the first 2 weeks.",
+      "sideEffects_hi": "शुरुआत में पेट में हल्की गैस, मतली या दस्त हो सकते हैं जो धीरे-धीरे ठीक हो जाते हैं।",
+      "warnings_en": "Avoid binge alcohol. Inform doctor before any CT scan requiring iodine dye.",
+      "warnings_hi": "शराब से दूर रहें। सीटी स्कैन या किसी जांच से पहले डॉक्टर को सूचित करें।",
+      "missedDose_en": "Take with your next meal. Never take a double dose.",
+      "missedDose_hi": "अगले भोजन के साथ लें। कभी भी एक साथ दो गोलियां न लें।"
+    },
+    {
+      "id": "glimepiride-1",
+      "name": "Amaryl 1mg / Glimestar 1",
+      "genericName": "Glimepiride 1mg",
+      "strength": "1 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Stimulates the pancreas to release more insulin in diabetes.",
+      "usedFor_hi": "पैंक्रियाज से इंसुलिन का स्राव बढ़ाकर शुगर को कम करने के लिए।",
+      "howToTake_en": "Take once daily immediately before or with your very first substantial meal (breakfast).",
+      "howToTake_hi": "रोजाना सुबह नाश्ता शुरू करने से ठीक पहले या नाश्ते के साथ 1 गोली लें।",
+      "sideEffects_en": "Can cause sudden low blood sugar (hypoglycemia): trembling, sweating, hunger, confusion.",
+      "sideEffects_hi": "शुगर अचानक बहुत कम हो सकती है: हाथ कांपना, पसीना, भूख लगना, चक्कर आना।",
+      "warnings_en": "Never skip meals after taking this medicine. Keep sugar candy or glucose handy.",
+      "warnings_hi": "यह दवा लेने के बाद खाना कभी न छोड़ें। अपने पास हमेशा मीठी टॉफी या चीनी रखें।",
+      "missedDose_en": "Skip if you miss breakfast; take with next meal only if advised by doctor.",
+      "missedDose_hi": "नाश्ता छूट गया हो तो न लें; अगली खुराक पर ध्यान दें।"
+    },
+    {
+      "id": "teneligliptin-20",
+      "name": "Zita 20 / Dynaglipt 20",
+      "genericName": "Teneligliptin Hydrobromide Hydrate 20mg",
+      "strength": "20 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Controls post-meal blood sugar surges in Type 2 Diabetes.",
+      "usedFor_hi": "टाइप-2 डायबिटीज में भोजन के बाद बढ़ने वाली शुगर को नियंत्रित करने के लिए।",
+      "howToTake_en": "Take once a day before or after breakfast with water.",
+      "howToTake_hi": "दिन में एक बार सुबह नाश्ते से पहले या बाद में पानी के साथ लें।",
+      "sideEffects_en": "Constipation, headache, mild upper respiratory infection.",
+      "sideEffects_hi": "हल्का सिरदर्द, कब्ज या जुकाम जैसा महसूस होना।",
+      "warnings_en": "Doctor prescription only. Safe for mild kidney conditions under monitoring.",
+      "warnings_hi": "केवल डॉक्टर के परामर्श से लें।",
+      "missedDose_en": "Take when remembered unless close to next morning.",
+      "missedDose_hi": "याद आने पर लें।"
+    },
+    {
+      "id": "amlodipine-5",
+      "name": "Stamlo 5 / Amlopres 5",
+      "genericName": "Amlodipine Besylate 5mg",
+      "strength": "5 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Relaxes blood vessels to lower blood pressure and protect against heart strain.",
+      "usedFor_hi": "रक्त वाहिकाओं को शिथिल कर हाई बीपी कम करने और दिल को सुरक्षित रखने के लिए।",
+      "howToTake_en": "Take 1 tablet at the same hour every day, with or without food.",
+      "howToTake_hi": "रोजाना एक ही समय पर (सुबह या रात को) 1 गोली पानी के साथ लें।",
+      "sideEffects_en": "Swelling in ankles/feet (edema), flushing, mild dizziness when standing quickly.",
+      "sideEffects_hi": "पैरों या टखनों में हल्की सूजन, चेहरे पर गर्माहट या खड़े होने पर हल्का चक्कर।",
+      "warnings_en": "Do not stop suddenly even if BP feels fine. Rise slowly from chair or bed.",
+      "warnings_hi": "बीपी सामान्य होने पर भी खुद से बंद न करें। अचानक उठने से बचें।",
+      "missedDose_en": "Take within 12 hours. If more than 12 hours have passed, wait for next scheduled dose.",
+      "missedDose_hi": "12 घंटे के भीतर याद आए तो लें, वरना अगली खुराक का इंतजार करें।"
+    },
+    {
+      "id": "telmisartan-40",
+      "name": "Telma 40 / Tazloc 40",
+      "genericName": "Telmisartan 40mg",
+      "strength": "40 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Treats hypertension and provides kidney protection for diabetic seniors.",
+      "usedFor_hi": "उच्च रक्तचाप को घटाने और डायबिटीज के मरीजों की किडनी की सुरक्षा के लिए।",
+      "howToTake_en": "Take 1 tablet daily at a consistent time in the morning.",
+      "howToTake_hi": "रोजाना सुबह एक निश्चित समय पर 1 गोली पानी के साथ लें।",
+      "sideEffects_en": "Dizziness, sinus congestion, elevated potassium levels.",
+      "sideEffects_hi": "चक्कर आना, नाक बंद होना, खून में पोटेशियम का स्तर बढ़ना।",
+      "warnings_en": "Do not take potassium supplements or salt substitutes without doctor check.",
+      "warnings_hi": "डॉक्टर से पूछे बिना पोटेशियम सप्लीमेंट या लो-सोडियम नमक न लें।",
+      "missedDose_en": "Take as soon as remembered on the same day.",
+      "missedDose_hi": "उसी दिन याद आने पर लें।"
+    },
+    {
+      "id": "losartan-50",
+      "name": "Losar 50 / Repace 50",
+      "genericName": "Losartan Potassium 50mg",
+      "strength": "50 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Lowers blood pressure and reduces stroke risk in high blood pressure patients.",
+      "usedFor_hi": "ब्लड प्रेशर घटाने और स्ट्रोक के खतरे को कम करने के लिए।",
+      "howToTake_en": "Take once daily with water, with or without meals.",
+      "howToTake_hi": "दिन में एक बार भोजन के साथ या बिना भोजन के पानी से लें।",
+      "sideEffects_en": "Fatigue, low blood pressure on standing, nasal congestion.",
+      "sideEffects_hi": "थकान, चक्कर या नाक बंद होना।",
+      "warnings_en": "Requires regular monitoring of kidney function and potassium in elderly.",
+      "warnings_hi": "बुजुर्गों में किडनी और पोटेशियम की समय-समय पर जांच जरूरी है।",
+      "missedDose_en": "Take when remembered. Do not take two doses together.",
+      "missedDose_hi": "याद आने पर लें। दोहरी खुराक न लें।"
+    },
+    {
+      "id": "metoprolol-25",
+      "name": "Betaloc 25 / Metolar 25",
+      "genericName": "Metoprolol Succinate Prolonged Release 25mg",
+      "strength": "25 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Slows rapid heartbeat, controls high blood pressure, and relieves angina chest tightness.",
+      "usedFor_hi": "दिल की तेज धड़कन को सामान्य करने, बीपी घटाने और सीने के खिंचाव में।",
+      "howToTake_en": "Swallow whole with food or immediately after meals. Do not crush.",
+      "howToTake_hi": "भोजन के साथ या तुरंत बाद पूरी गोली निगलें। गोली को तोड़ें या चबाएं नहीं।",
+      "sideEffects_en": "Slow pulse rate (bradycardia), cold hands/feet, tiredness, vivid dreams.",
+      "sideEffects_hi": "धड़कन धीमी होना, हाथ-पैर ठंडे पड़ना, सुस्ती आना।",
+      "warnings_en": "Never stop abruptly; doing so can trigger a dangerous spike in heart rate.",
+      "warnings_hi": "अचानक दवा बंद करने से दिल की धड़कन खतरनाक रूप से बढ़ सकती है।",
+      "missedDose_en": "Take if remembered within 4-6 hours, otherwise skip.",
+      "missedDose_hi": "4-6 घंटे के भीतर याद आए तो लें।"
+    },
+    {
+      "id": "atenolol-50",
+      "name": "Aten 50 / Betacard 50",
+      "genericName": "Atenolol 50mg",
+      "strength": "50 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Manages irregular heartbeat, high blood pressure, and prevents heart attacks.",
+      "usedFor_hi": "अनियमित दिल की धड़कन और उच्च रक्तचाप को नियंत्रित करने के लिए।",
+      "howToTake_en": "Take once a day in the morning before breakfast.",
+      "howToTake_hi": "रोजाना सुबह नाश्ते से पहले 1 गोली लें।",
+      "sideEffects_en": "Fatigue, dizziness, cold extremities.",
+      "sideEffects_hi": "थकान, चक्कर और हाथ-पैर ठंडे रहना।",
+      "warnings_en": "Check your pulse regularly. If pulse is below 55 bpm, inform doctor.",
+      "warnings_hi": "अपनी नब्ज की जांच करते रहें; 55 से कम होने पर डॉक्टर को बताएं।",
+      "missedDose_en": "Take as soon as remembered unless it is evening.",
+      "missedDose_hi": "याद आने पर लें।"
+    },
+    {
+      "id": "pantoprazole-40",
+      "name": "Pantocid 40 / Pan 40",
+      "genericName": "Pantoprazole Sodium Gastro-resistant 40mg",
+      "strength": "40 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Heals stomach ulcers, relieves burning acid reflux (GERD), and prevents acidity.",
+      "usedFor_hi": "पेट के अल्सर को ठीक करने, सीने की तेज जलन और एसिडिटी से राहत देने के लिए।",
+      "howToTake_en": "Take 1 tablet first thing in the morning on an empty stomach, 30 to 45 minutes before breakfast.",
+      "howToTake_hi": "सुबह उठकर खाली पेट, नाश्ते से 30 से 45 मिनट पहले 1 गोली पानी से पूरी निगलें।",
+      "sideEffects_en": "Headache, dry mouth, mild loose stools. Long term use can lower magnesium and B12.",
+      "sideEffects_hi": "सिरदर्द, मुंह सूखना। बहुत लंबे समय तक लेने से विटामिन बी12 और कैल्शियम कम हो सकता है।",
+      "warnings_en": "Do not crush or chew. Take only for the duration advised by your physician.",
+      "warnings_hi": "गोली को चबाएं नहीं। डॉक्टर जितने दिन कहें उतने दिन ही लें।",
+      "missedDose_en": "Take before your lunch or next meal on an empty stomach.",
+      "missedDose_hi": "दोपहर के खाने से पहले खाली पेट लें।"
+    },
+    {
+      "id": "omeprazole-20",
+      "name": "Omez 20",
+      "genericName": "Omeprazole 20mg",
+      "strength": "20 mg",
+      "type": "Capsule",
+      "prescriptionRequired": false,
+      "usedFor_en": "Reduces stomach acid production, treats sour burps, and eases heartburn.",
+      "usedFor_hi": "पेट में एसिड बनना कम करने, खट्टी डकारें रोकने और सीने की जलन में।",
+      "howToTake_en": "Take 1 capsule with water 30 minutes before morning breakfast.",
+      "howToTake_hi": "सुबह नाश्ता करने से 30 मिनट पहले 1 कैप्सूल पानी के साथ निगलें।",
+      "sideEffects_en": "Stomach gas, nausea, mild headache.",
+      "sideEffects_hi": "पेट में गैस, जी मिचलाना या सिरदर्द।",
+      "warnings_en": "Do not open or chew the capsule pellets.",
+      "warnings_hi": "कैप्सूल को खोलकर या चबाकर न खाएं।",
+      "missedDose_en": "Take before your next meal.",
+      "missedDose_hi": "अगले भोजन से पहले लें।"
+    },
+    {
+      "id": "rabeprazole-20",
+      "name": "Razo 20 / Happi 20",
+      "genericName": "Rabeprazole Sodium 20mg",
+      "strength": "20 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Fast-acting acid reducer for gastroesophageal reflux and severe burning.",
+      "usedFor_hi": "तेज एसिडिटी और सीने की जलन से तुरंत राहत दिलाने के लिए।",
+      "howToTake_en": "Take 1 tablet empty stomach in the morning before food.",
+      "howToTake_hi": "सुबह भोजन से पहले खाली पेट 1 गोली लें।",
+      "sideEffects_en": "Abdominal pain, dizziness, constipation.",
+      "sideEffects_hi": "पेट में हल्का दर्द, चक्कर या कब्ज।",
+      "warnings_en": "Inform doctor if burning pain spreads to neck or arm.",
+      "warnings_hi": "जलन के साथ सीने में दर्द हो तो तुरंत डॉक्टर से संपर्क करें।",
+      "missedDose_en": "Take when remembered before food.",
+      "missedDose_hi": "भोजन से पहले याद आने पर लें।"
+    },
+    {
+      "id": "antacid-gel",
+      "name": "Digene Gel / Gelusil Liquid",
+      "genericName": "Magnesium Hydroxide + Aluminium Hydroxide + Simethicone",
+      "strength": "10 ml dose",
+      "type": "Oral Suspension",
+      "prescriptionRequired": false,
+      "usedFor_en": "Instantly neutralizes stomach acid and relieves bloated abdominal gas within minutes.",
+      "usedFor_hi": "पेट के एसिड को तुरंत शांत करने और पेट फूलने/गैस में चंद मिनटों में आराम देने के लिए।",
+      "howToTake_en": "Shake bottle well. Take 2 teaspoons (10ml) after meals or at bedtime when burning occurs.",
+      "howToTake_hi": "शीशी को अच्छी तरह हिलाएं। खाने के बाद या रात को जलन होने पर 2 चम्मच (10ml) पिएं।",
+      "sideEffects_en": "Chalky taste. Aluminium can cause mild constipation, magnesium can cause mild laxative effect.",
+      "sideEffects_hi": "मुंह में हल्का खड़िया जैसा स्वाद, ज्यादा लेने पर दस्त या कब्ज हो सकता है।",
+      "warnings_en": "Keep at least a 2-hour gap between antacids and other medicines (antacids block absorption).",
+      "warnings_hi": "अन्य दवाइयों और इस सिरप के बीच कम से कम 2 घंटे का अंतर रखें।",
+      "missedDose_en": "Take only when feeling acidity or symptoms.",
+      "missedDose_hi": "जरूरत पड़ने पर ही लें।"
+    },
+    {
+      "id": "cetirizine-10",
+      "name": "Cetzine 10 / Alerid 10",
+      "genericName": "Cetirizine Hydrochloride 10mg",
+      "strength": "10 mg",
+      "type": "Tablet",
+      "prescriptionRequired": false,
+      "usedFor_en": "Relieves allergic sneezing, runny nose, itchy watery eyes, and skin hives.",
+      "usedFor_hi": "एलर्जी की छींकें, बहती नाक, आंखों में खुजली और त्वचा के चकत्तों में आराम देता है।",
+      "howToTake_en": "Take 1 tablet once a day, preferably at bedtime with a glass of water.",
+      "howToTake_hi": "रात को सोने से पहले 1 गोली पानी के साथ लें।",
+      "sideEffects_en": "Drowsiness, dry mouth, tiredness, mild dizziness.",
+      "sideEffects_hi": "नींद और सुस्ती आना, मुंह सूखना, हल्का चक्कर।",
+      "warnings_en": "Causes sleepiness; do not drive, cook near fire, or operate machinery after taking.",
+      "warnings_hi": "इसे लेने के बाद नींद आ सकती है; इसलिए गाड़ी न चलाएं और भारी काम न करें।",
+      "missedDose_en": "Take before sleeping if missed.",
+      "missedDose_hi": "सोने से पहले लें।"
+    },
+    {
+      "id": "levocetirizine-5",
+      "name": "1-AL 5 / Levocet 5",
+      "genericName": "Levocetirizine Dihydrochloride 5mg",
+      "strength": "5 mg",
+      "type": "Tablet",
+      "prescriptionRequired": false,
+      "usedFor_en": "Relieves seasonal allergic rhinitis and itching with less daytime sedation.",
+      "usedFor_hi": "सर्दी-जुकाम की एलर्जी, छींक और खुजली के लिए कम सुस्ती वाली दवा।",
+      "howToTake_en": "Take 1 tablet once daily in the evening with water.",
+      "howToTake_hi": "शाम के समय 1 गोली पानी के साथ लें।",
+      "sideEffects_en": "Mild sleepiness, fatigue, dry mouth.",
+      "sideEffects_hi": "हल्की सुस्ती, थकान या मुंह सूखना।",
+      "warnings_en": "Elderly patients should take with caution if they have prostate enlargement or kidney decline.",
+      "warnings_hi": "पेशाब रुकने की समस्या वाले बुजुर्ग डॉक्टर से पूछकर लें।",
+      "missedDose_en": "Take when remembered.",
+      "missedDose_hi": "याद आने पर लें।"
+    },
+    {
+      "id": "fexofenadine-120",
+      "name": "Allegra 120",
+      "genericName": "Fexofenadine Hydrochloride 120mg",
+      "strength": "120 mg",
+      "type": "Tablet",
+      "prescriptionRequired": false,
+      "usedFor_en": "Non-drowsy allergy relief for runny nose, seasonal pollen allergy, and skin hives.",
+      "usedFor_hi": "बिना सुस्ती लाए एलर्जी, बहती नाक और त्वचा की खुजली ठीक करने के लिए।",
+      "howToTake_en": "Take 1 tablet daily with plain water. Avoid taking with fruit juices (apple/orange/grapefruit).",
+      "howToTake_hi": "सादे पानी के साथ 1 गोली लें। इसे फलों के जूस (संतरा/सेब) के साथ न लें।",
+      "sideEffects_en": "Headache, nausea, occasional dizziness.",
+      "sideEffects_hi": "हल्का सिरदर्द या जी मिचलाना।",
+      "warnings_en": "Do not take antacids containing aluminium/magnesium within 2 hours of this medicine.",
+      "warnings_hi": "इसके साथ एंटासिड सिरप न पिएं (2 घंटे का अंतर रखें)।",
+      "missedDose_en": "Take as soon as remembered.",
+      "missedDose_hi": "याद आने पर लें।"
+    },
+    {
+      "id": "dextromethorphan-syrup",
+      "name": "Benadryl DR / Ascoril D",
+      "genericName": "Dextromethorphan Hydrobromide Syrup",
+      "strength": "10 mg / 5 ml",
+      "type": "Syrup",
+      "prescriptionRequired": false,
+      "usedFor_en": "Suppresses dry, tickly, irritating cough that keeps you awake at night.",
+      "usedFor_hi": "सूखी और परेशान करने वाली खांसी को दबाने के लिए।",
+      "howToTake_en": "Take 1 to 2 measuring spoons (5-10ml) 3 times a day as needed.",
+      "howToTake_hi": "दिन में 2 से 3 बार 1-2 चम्मच (5-10ml) नापकर पिएं।",
+      "sideEffects_en": "Drowsiness, lightheadedness, mild nausea.",
+      "sideEffects_hi": "हल्की नींद आना, चक्कर और जी मिचलाना।",
+      "warnings_en": "Not for wet cough with heavy chest phlegm (wet cough requires phlegm to come out).",
+      "warnings_hi": "बलगम वाली गीली खांसी में इसे न पिएं (उसमें बलगम निकलना जरूरी है)।",
+      "missedDose_en": "Take when coughing causes discomfort.",
+      "missedDose_hi": "खांसी होने पर लें।"
+    },
+    {
+      "id": "ambroxol-syrup",
+      "name": "Ascoril LS / Mucolite",
+      "genericName": "Ambroxol + Levosalbutamol + Guaiphenesin",
+      "strength": "5 ml dose",
+      "type": "Syrup",
+      "prescriptionRequired": true,
+      "usedFor_en": "Thins and clears sticky chest mucus/phlegm in productive wet cough.",
+      "usedFor_hi": "छाती में जमे गाढ़े बलगम को पतला कर खांसी के साथ बाहर निकालने के लिए।",
+      "howToTake_en": "Take 5ml after food with a glass of warm water 2 to 3 times daily.",
+      "howToTake_hi": "खाना खाने के बाद 5ml गुनगुने पानी के साथ दिन में 2-3 बार लें।",
+      "sideEffects_en": "Tremors in fingers, fast pulse, palpitations, upset stomach.",
+      "sideEffects_hi": "हाथों में हल्की कंपकंपी, दिल की धड़कन तेज होना।",
+      "warnings_en": "Heart patients and seniors with tremors must consult doctor before taking.",
+      "warnings_hi": "दिल के मरीज और हाथ कांपने वाले बुजुर्ग डॉक्टर की सलाह पर ही लें।",
+      "missedDose_en": "Take with next scheduled meal.",
+      "missedDose_hi": "अगले भोजन के साथ लें।"
+    },
+    {
+      "id": "ors-packet",
+      "name": "Electral ORS / Enerzal",
+      "genericName": "Oral Rehydration Salts (WHO Formula)",
+      "strength": "21.8 g packet for 1 Liter",
+      "type": "Powder",
+      "prescriptionRequired": false,
+      "usedFor_en": "Replaces vital water, sodium, potassium, and glucose lost during diarrhea, vomiting, or heat exhaustion.",
+      "usedFor_hi": "दस्त, उल्टी या तेज गर्मी में शरीर से निकले पानी और नमक की भरपाई करने वाला जीवनरक्षक घोल।",
+      "howToTake_en": "Dissolve the entire contents of 1 packet in exactly 1 liter of clean boiled and cooled water. Sip throughout the day.",
+      "howToTake_hi": "पूरे 1 पैकेट को ठीक 1 लीटर उबले और ठंडे किए गए साफ पानी में घोलें। दिन भर थोड़ा-थोड़ा पिएं।",
+      "sideEffects_en": "None when mixed in the correct volume of water.",
+      "sideEffects_hi": "सही मात्रा में पानी मिलाने पर कोई दुष्प्रभाव नहीं होता।",
+      "warnings_en": "Never mix in milk, soup, or soda. Do not boil prepared solution. Discard leftover solution after 24 hours.",
+      "warnings_hi": "दूध या सूप में न मिलाएं। बने हुए घोल को 24 घंटे के बाद फेंक दें और नया बनाएं।",
+      "missedDose_en": "Drink freely whenever thirsty or after every loose motion.",
+      "missedDose_hi": "प्यास लगने पर या हर बार दस्त के बाद पिएं।"
+    },
+    {
+      "id": "loperamide-2",
+      "name": "Imodium 2mg / Lopamide",
+      "genericName": "Loperamide Hydrochloride 2mg",
+      "strength": "2 mg",
+      "type": "Capsule",
+      "prescriptionRequired": true,
+      "usedFor_en": "Slows intestinal contractions to control severe watery loose motions.",
+      "usedFor_hi": "आंतों की गति को धीमा कर पतले दस्त को रोकने के लिए।",
+      "howToTake_en": "Take 1 capsule after a loose stool with a glass of water. Do not exceed 4 capsules a day.",
+      "howToTake_hi": "पतला दस्त होने पर 1 गोली पानी से लें। दिन में 4 से अधिक न लें।",
+      "sideEffects_en": "Severe constipation, stomach bloating, abdominal cramps, sleepiness.",
+      "sideEffects_hi": "कब्ज हो जाना, पेट फूलना, सुस्ती आना।",
+      "warnings_en": "Never use if you have bloody stools or high fever (bacteria must be eliminated). Stop immediately once stools become firm.",
+      "warnings_hi": "दस्त में खून आ रहा हो या तेज बुखार हो तो इसे बिल्कुल न लें। मल बंधते ही दवा बंद कर दें।",
+      "missedDose_en": "Only take after another loose stool.",
+      "missedDose_hi": "दस्त होने पर ही लें।"
+    },
+    {
+      "id": "racecadotril-100",
+      "name": "Redotril 100 / Enuff 100",
+      "genericName": "Racecadotril 100mg",
+      "strength": "100 mg",
+      "type": "Capsule",
+      "prescriptionRequired": true,
+      "usedFor_en": "Reduces water secretion into the intestines during acute diarrhea without paralyzing gut movement.",
+      "usedFor_hi": "आंतों में पानी के रिसाव को कम कर दस्त को रोकने में मदद करता है।",
+      "howToTake_en": "Take 1 capsule 3 times daily before meals with water for up to 3 days.",
+      "howToTake_hi": "भोजन से पहले दिन में 3 बार 1 कैप्सूल पानी के साथ लें।",
+      "sideEffects_en": "Headache, mild tonsillitis, rash.",
+      "sideEffects_hi": "हल्का सिरदर्द या त्वचा पर दाने।",
+      "warnings_en": "Always take with plenty of ORS fluid.",
+      "warnings_hi": "इसके साथ ओआरएस का घोल जरूर पिएं।",
+      "missedDose_en": "Take before your next meal.",
+      "missedDose_hi": "अगले भोजन से पहले लें।"
+    },
+    {
+      "id": "isabgol-husk",
+      "icon": "🌾",
+      "name": "Softovac / Pure Isabgol Husk",
+      "genericName": "Psyllium (Isabgol) Husk",
+      "strength": "1 to 2 tablespoons (5-10g)",
+      "type": "Powder",
+      "prescriptionRequired": false,
+      "usedFor_en": "Natural bulk-forming fiber for gentle relief from constipation and regulating cholesterol.",
+      "usedFor_hi": "कब्ज दूर करने, पेट साफ करने और पाचन सुधारने के लिए प्राकृतिक रेशा (फाइबर)।",
+      "howToTake_en": "Stir 1-2 teaspoons into a glass of warm water or milk, stir quickly and drink immediately before it thickens, followed by another glass of water.",
+      "howToTake_hi": "1-2 चम्मच ईसबगोल एक गिलास गुनगुने पानी या दूध में घोलकर तुरंत पी लें, फिर एक गिलास सादा पानी और पिएं।",
+      "sideEffects_en": "Mild gas or bloating if not taken with adequate water.",
+      "sideEffects_hi": "कम पानी पीने पर पेट में भारीपन या गैस हो सकती है।",
+      "warnings_en": "Must be taken with plenty of water to prevent blockages in the food pipe or bowel.",
+      "warnings_hi": "इसके साथ पर्याप्त पानी पीना बहुत जरूरी है ताकि यह गले या आंत में न फंसे।",
+      "missedDose_en": "Take at bedtime.",
+      "missedDose_hi": "रात को सोते समय लें।"
+    },
+    {
+      "id": "lactulose-syrup",
+      "name": "Duphalac / Cremaffin Plus",
+      "genericName": "Lactulose Solution USP 10g / 15ml",
+      "strength": "15 ml dose",
+      "type": "Syrup",
+      "prescriptionRequired": false,
+      "usedFor_en": "Gentle osmotic laxative that softens stool by drawing water into bowel.",
+      "usedFor_hi": "मल को नरम बनाकर पेट आसानी से साफ करने वाला मीठा सिरप।",
+      "howToTake_en": "Take 15ml to 30ml at bedtime with a glass of warm water. May take 24-48 hours to work.",
+      "howToTake_hi": "रात को सोते समय 15ml से 30ml सिरप एक गिलास गुनगुने पानी के साथ पिएं।",
+      "sideEffects_en": "Flatulence, stomach rumbling, mild cramps initially.",
+      "sideEffects_hi": "शुरुआत में पेट में गुड़गुड़ाहट और गैस हो सकती है।",
+      "warnings_en": "Diabetic seniors should monitor sugar as it contains synthetic sugars.",
+      "warnings_hi": "डायबिटीज के मरीज डॉक्टर से पूछकर ही लें।",
+      "missedDose_en": "Take the next night.",
+      "missedDose_hi": "अगली रात को लें।"
+    },
+    {
+      "id": "bisacodyl-5",
+      "name": "Dulcolax 5mg",
+      "genericName": "Bisacodyl 5mg",
+      "strength": "5 mg",
+      "type": "Tablet",
+      "prescriptionRequired": false,
+      "usedFor_en": "Short-term overnight relief from stubborn constipation by stimulating bowel wall.",
+      "usedFor_hi": "जिद्दी कब्ज से रात भर में राहत पाने के लिए।",
+      "howToTake_en": "Swallow 1 tablet whole with water at bedtime. Do not take with milk or antacids.",
+      "howToTake_hi": "रात को सोते समय 1 गोली पानी से पूरी निगलें। इसे दूध या एंटासिड के साथ न लें।",
+      "sideEffects_en": "Abdominal cramping, griping sensation, diarrhea.",
+      "sideEffects_hi": "पेट में मरोड़ और दस्त हो सकते हैं।",
+      "warnings_en": "Do not use for more than 5 consecutive days (causes bowel habituation and lazy colon).",
+      "warnings_hi": "लगातार 5 दिनों से अधिक न लें, इससे आंतों की आदत बिगड़ सकती है।",
+      "missedDose_en": "Take only if constipation persists next night.",
+      "missedDose_hi": "जरूरत होने पर अगली रात लें।"
+    },
+    {
+      "id": "atorvastatin-10",
+      "name": "Atorva 10 / Storvas 10",
+      "genericName": "Atorvastatin Calcium 10mg",
+      "strength": "10 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Lowers bad LDL cholesterol and triglycerides, reducing heart attack risk.",
+      "usedFor_hi": "खराब कोलेस्ट्रॉल (LDL) को कम करने और दिल के दौरे से बचाव के लिए।",
+      "howToTake_en": "Take 1 tablet every night after dinner with water.",
+      "howToTake_hi": "रोज रात को खाना खाने के बाद 1 गोली पानी के साथ लें।",
+      "sideEffects_en": "Muscle aches or weakness, mild indigestion, slight elevation in liver enzymes.",
+      "sideEffects_hi": "मांसपेशियों में दर्द या कमजोरी, अपच।",
+      "warnings_en": "Inform your doctor immediately if you experience unexplained, severe muscle soreness or brownish urine.",
+      "warnings_hi": "मांसपेशियों में बहुत तेज दर्द या गहरे रंग का पेशाब होने पर तुरंत डॉक्टर को बताएं।",
+      "missedDose_en": "Take if remembered before noon; otherwise wait for bedtime dose.",
+      "missedDose_hi": "रात को ही लें।"
+    },
+    {
+      "id": "rosuvastatin-10",
+      "name": "Rozavel 10 / Rosuvas 10",
+      "genericName": "Rosuvastatin 10mg",
+      "strength": "10 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Potent cholesterol-lowering medication for plaque stabilization in coronary vessels.",
+      "usedFor_hi": "नसों में जमी चर्बी को घटाने और कोलेस्ट्रॉल नियंत्रित रखने के लिए।",
+      "howToTake_en": "Take 1 tablet once daily, preferably in the evening or night.",
+      "howToTake_hi": "शाम या रात को 1 गोली नियमित समय पर लें।",
+      "sideEffects_en": "Joint pain, headache, mild abdominal pain, weakness.",
+      "sideEffects_hi": "जोड़ों में दर्द, सिरदर्द या हल्का पेट दर्द।",
+      "warnings_en": "Prescription only. Avoid heavy alcohol consumption.",
+      "warnings_hi": "डॉक्टर की सलाह से लें और शराब से बचें।",
+      "missedDose_en": "Take when remembered.",
+      "missedDose_hi": "याद आने पर लें।"
+    },
+    {
+      "id": "aspirin-75",
+      "name": "Ecosprin 75",
+      "genericName": "Aspirin (Acetylsalicylic Acid) Gastro-resistant 75mg",
+      "strength": "75 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Antiplatelet blood thinner that prevents dangerous blood clots from blocking heart or brain vessels.",
+      "usedFor_hi": "खून को पतला रखने और दिल के दौरे व लकवे (स्ट्रोक) के थक्कों से बचाने के लिए।",
+      "howToTake_en": "Take 1 tablet daily with a major meal (lunch or dinner) to protect stomach lining. Swallow whole.",
+      "howToTake_hi": "पेट की सुरक्षा के लिए दोपहर या रात के भोजन के साथ 1 गोली पूरी निगलें।",
+      "sideEffects_en": "Easy bruising, longer bleeding from small cuts, stomach irritation or micro-bleeding.",
+      "sideEffects_hi": "हल्की चोट पर नीला पड़ना, खून देर से जमना, पेट में जलन।",
+      "warnings_en": "Never combine with painkillers like Brufen/Combiflam without doctor's permission. Inform dentist before tooth extraction.",
+      "warnings_hi": "दर्द की अन्य गोलियों के साथ न लें। दांत निकलवाने या ऑपरेशन से पहले डॉक्टर को बताएं।",
+      "missedDose_en": "Take with next meal. Never double the dose.",
+      "missedDose_hi": "अगले भोजन के साथ लें। दोहरी खुराक न लें।"
+    },
+    {
+      "id": "clopidogrel-75",
+      "name": "Deplatt 75 / Plavix 75",
+      "genericName": "Clopidogrel 75mg",
+      "strength": "75 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Prevents blood clot formation after heart stents, bypass surgery, or stroke.",
+      "usedFor_hi": "हार्ट स्टेंट डलने या स्ट्रोक के बाद खून के थक्के बनने से रोकने के लिए।",
+      "howToTake_en": "Take 1 tablet at the same time each day with or without food.",
+      "howToTake_hi": "रोजाना एक ही समय पर 1 गोली पानी से लें।",
+      "sideEffects_en": "Nosebleeds, bruising, skin bleeding dots.",
+      "sideEffects_hi": "नाक से खून आना, त्वचा पर नीले निशान पड़ना।",
+      "warnings_en": "Do not stop taking this medicine without cardiologist guidance; doing so can block heart stents.",
+      "warnings_hi": "हार्ट स्पेशलिस्ट से पूछे बिना इसे कभी बंद न करें, स्टेंट बंद होने का खतरा रहता है।",
+      "missedDose_en": "Take as soon as remembered within 12 hours.",
+      "missedDose_hi": "12 घंटे के भीतर याद आए तो लें।"
+    },
+    {
+      "id": "diclofenac-gel",
+      "name": "Volini Gel / Omnigel",
+      "genericName": "Diclofenac Diethylamine + Virgin Linseed Oil + Methyl Salicylate + Menthol",
+      "strength": "1.16% w/w",
+      "type": "Gel",
+      "prescriptionRequired": false,
+      "usedFor_en": "Provides targeted relief for aching knees, stiff neck, shoulder sprains, and backache directly through skin.",
+      "usedFor_hi": "घुटने के दर्द, गर्दन की अकड़न, मोच और कमर दर्द में त्वचा पर लगाकर राहत पाने के लिए।",
+      "howToTake_en": "Squeeze 1-2 inches of gel on painful area and gently massage 3 to 4 times a day. Wash hands after use.",
+      "howToTake_hi": "दर्द वाली जगह पर थोड़ा जेल लगाकर हल्के हाथ से दिन में 3-4 बार मलें। लगाने के बाद हाथ धो लें।",
+      "sideEffects_en": "Mild skin redness, tingling, or itching at application site.",
+      "sideEffects_hi": "लगाने वाली जगह पर हल्की झनझनाहट या लाली।",
+      "warnings_en": "Do not apply on open wounds, cuts, eyes, or burned skin. Keep away from face.",
+      "warnings_hi": "कटे हुए घाव, जलने वाली जगह या आंखों के पास न लगाएं।",
+      "missedDose_en": "Apply when discomfort returns.",
+      "missedDose_hi": "दर्द होने पर लगाएं।"
+    },
+    {
+      "id": "salbutamol-inhaler",
+      "name": "Asthalin Inhaler (100mcg)",
+      "genericName": "Salbutamol (Albuterol) Inhaler",
+      "strength": "100 mcg per puff",
+      "type": "Inhaler",
+      "prescriptionRequired": true,
+      "usedFor_en": "Fast-acting rescue inhaler that opens constricted airways within 3-5 minutes during sudden breathlessness.",
+      "usedFor_hi": "सांस फूलने या दमे के दौरे पर 3 से 5 मिनट में सांस की नली खोलने वाला जीवनरक्षक इनहेलर।",
+      "howToTake_en": "Shake well. Exhale completely, place mouthpiece between lips, press canister while taking a slow, deep breath in, hold breath for 10 seconds. Usually 1 to 2 puffs.",
+      "howToTake_hi": "इनहेलर हिलाएं, पूरी सांस बाहर निकालें, मुंह में लगाकर गहरा सांस अंदर खींचते हुए दबाएं, 10 सेकंड सांस रोकें। 1-2 पफ लें।",
+      "sideEffects_en": "Trembling in hands, temporary rapid heart racing, slight nervousness.",
+      "sideEffects_hi": "हाथों में कंपन, दिल की धड़कन तेज होना, हल्की घबराहट।",
+      "warnings_en": "If you need this rescue inhaler more than twice a week, your asthma is uncontrolled; see a doctor.",
+      "warnings_hi": "अगर हफ्ते में 2 बार से ज्यादा जरूरत पड़े तो तुरंत डॉक्टर को दिखाएं।",
+      "missedDose_en": "Use only when experiencing shortness of breath or before prescribed exertion.",
+      "missedDose_hi": "सांस फूलने पर ही इस्तेमाल करें।"
+    },
+    {
+      "id": "budesonide-inhaler",
+      "name": "Budecort 200 Inhaler",
+      "genericName": "Budesonide Inhalation Aerosol 200mcg",
+      "strength": "200 mcg per puff",
+      "type": "Inhaler",
+      "prescriptionRequired": true,
+      "usedFor_en": "Daily preventive steroid inhaler that reduces chronic swelling and mucus in asthmatic lungs.",
+      "usedFor_hi": "फेफड़ों की सूजन घटाने और दमे के दौरे से बचाव के लिए रोज लिया जाने वाला इनहेलर।",
+      "howToTake_en": "Take 1-2 puffs morning and night regularly. Always rinse mouth and gargle with water afterwards and spit out.",
+      "howToTake_hi": "सुबह और रात को नियमित पफ लें। लेने के बाद हमेशा पानी से गरारे करके कुल्ला थूक दें।",
+      "sideEffects_en": "Hoarse voice, fungal white patches in mouth (oral thrush if not gargling).",
+      "sideEffects_hi": "गला बैठना या मुंह में सफेद छाले (कुल्ला न करने पर)।",
+      "warnings_en": "Does not give instant relief during an acute attack; use Asthalin for emergencies.",
+      "warnings_hi": "यह अचानक दौरा पड़ने पर तुरंत राहत नहीं देता; उसके लिए अस्थालिन इस्तेमाल करें।",
+      "missedDose_en": "Take when remembered.",
+      "missedDose_hi": "याद आने पर लें।"
+    },
+    {
+      "id": "calcium-d3",
+      "name": "Shelcal 500",
+      "genericName": "Calcium 500mg + Vitamin D3 250 IU",
+      "strength": "500 mg",
+      "type": "Tablet",
+      "prescriptionRequired": false,
+      "usedFor_en": "Strengthens brittle bones (osteoporosis), prevents fractures, and supports joint health in elderly.",
+      "usedFor_hi": "हड्डियों को मजबूत बनाने (ऑस्टियोपोरोसिस), कमजोरी दूर करने और फ्रैक्चर से बचाव के लिए।",
+      "howToTake_en": "Take 1 tablet daily after lunch or dinner with a glass of water.",
+      "howToTake_hi": "दोपहर या रात के भोजन के बाद 1 गोली पानी से लें।",
+      "sideEffects_en": "Mild constipation, belching, chalky taste.",
+      "sideEffects_hi": "हल्की कब्ज या डकारें आना।",
+      "warnings_en": "Drink plenty of water to prevent kidney stones. Do not exceed recommended dosage.",
+      "warnings_hi": "खूब पानी पिएं ताकि पथरी का खतरा न रहे।",
+      "missedDose_en": "Take with your next meal.",
+      "missedDose_hi": "अगले भोजन के साथ लें।"
+    },
+    {
+      "id": "domperidone-10",
+      "name": "Domstal 10 / Vomistop",
+      "genericName": "Domperidone 10mg",
+      "strength": "10 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Relieves nausea, vomiting, feeling of fullness, and promotes stomach emptying.",
+      "usedFor_hi": "उल्टी, जी मिचलाना और पेट के भारीपन को ठीक करने के लिए।",
+      "howToTake_en": "Take 1 tablet 15 to 30 minutes before meals with water.",
+      "howToTake_hi": "भोजन से 15-30 मिनट पहले 1 गोली पानी के साथ लें।",
+      "sideEffects_en": "Dry mouth, headache, mild drowsiness.",
+      "sideEffects_hi": "मुंह सूखना, सिरदर्द या सुस्ती।",
+      "warnings_en": "Elderly patients with irregular heart rhythm should use with caution.",
+      "warnings_hi": "दिल की धड़कन की बीमारी वाले बुजुर्ग डॉक्टर से पूछकर लें।",
+      "missedDose_en": "Take before your next meal if feeling nauseous.",
+      "missedDose_hi": "उल्टी जैसा लगने पर भोजन से पहले लें।"
+    },
+    {
+      "id": "melatonin-3",
+      "name": "Meloset 3mg",
+      "genericName": "Melatonin 3mg",
+      "strength": "3 mg",
+      "type": "Tablet",
+      "prescriptionRequired": false,
+      "usedFor_en": "Restores natural circadian sleep rhythm in older adults with mild insomnia.",
+      "usedFor_hi": "बुजुर्गों में स्वाभाविक नींद का चक्र ठीक करने और समय पर सोने में मदद के लिए।",
+      "howToTake_en": "Take 1 tablet 30 to 60 minutes before bedtime in a darkened room.",
+      "howToTake_hi": "सोने से 30 से 60 मिनट पहले अंधेरे कमरे में 1 गोली पानी से लें।",
+      "sideEffects_en": "Morning grogginess, vivid dreams, mild daytime headache.",
+      "sideEffects_hi": "सुबह थोड़ी सुस्ती या भारीपन महसूस होना।",
+      "warnings_en": "Not an addictive sedative, but do not combine with sleeping pills or alcohol.",
+      "warnings_hi": "यह नशे की दवा नहीं है, लेकिन इसे शराब या नींद की अन्य दवाओं के साथ न लें।",
+      "missedDose_en": "Take only before bedtime; do not take in the morning.",
+      "missedDose_hi": "केवल रात को ही लें; सुबह कभी न लें।"
+    },
+    {
+      "id": "carboxymethylcellulose-drops",
+      "name": "Refresh Tears / Tear Drops",
+      "genericName": "Carboxymethylcellulose Sodium Eye Drops 0.5% w/v",
+      "strength": "0.5% w/v",
+      "type": "Eye Drops",
+      "prescriptionRequired": false,
+      "usedFor_en": "Moisturizes and soothes burning, gritty, tired, and dry eyes in older age.",
+      "usedFor_hi": "आंखों के सूखेपन, जलन, थकावट और किरकिराहट में ठंडक और नमी देने के लिए।",
+      "howToTake_en": "Wash hands. Pull lower eyelid down, squeeze 1-2 drops into eye pouch, close eye gently for 1 minute without rubbing.",
+      "howToTake_hi": "हाथ धोएं। निचली पलक खींचकर 1-2 बूंद आंख में डालें, आंख बंद करके 1 मिनट शांत बैठें। आंख मलें नहीं।",
+      "sideEffects_en": "Brief temporary blurred vision for 1 minute after instillation.",
+      "sideEffects_hi": "डालने के तुरंत बाद 1 मिनट के लिए हल्का धुंधलापन दिख सकता है।",
+      "warnings_en": "Do not touch dropper tip to eyelashes or fingers to avoid contamination. Discard bottle 30 days after opening.",
+      "warnings_hi": "ड्रॉपर के सिरे को हाथ या पलक से न छुएं। शीशी खोलने के 30 दिन बाद नई लें।",
+      "missedDose_en": "Put drops whenever eyes feel dry or burning.",
+      "missedDose_hi": "जलन होने पर डालें।"
+    },
+    {
+      "id": "nitrofurantoin-100",
+      "name": "Martifur 100",
+      "genericName": "Nitrofurantoin Sustained Release 100mg",
+      "strength": "100 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Eliminates bacteria in the urinary bladder during acute urinary tract infections.",
+      "usedFor_hi": "पेशाब की नली और मूत्राशय के बैक्टीरिया (यूटीआई) को खत्म करने के लिए।",
+      "howToTake_en": "Take 1 tablet twice daily with food or a glass of milk to enhance absorption.",
+      "howToTake_hi": "दूध या भोजन के साथ दिन में दो बार 1-1 गोली लें।",
+      "sideEffects_en": "Turns urine harmless dark yellow or brownish color, mild nausea.",
+      "sideEffects_hi": "पेशाब का रंग गहरा पीला या भूरा हो सकता है (यह सामान्य है), हल्की मतली।",
+      "warnings_en": "Complete the full 5-7 day course even if burning stops early. Not suitable in severe kidney failure.",
+      "warnings_hi": "लक्षण ठीक होने पर भी पूरा कोर्स करें। गंभीर किडनी रोग वाले मरीज न लें।",
+      "missedDose_en": "Take with food as soon as remembered.",
+      "missedDose_hi": "भोजन के साथ लें।"
+    },
+    {
+      "id": "betahistine-16",
+      "name": "Vertin 16",
+      "genericName": "Betahistine Dihydrochloride 16mg",
+      "strength": "16 mg",
+      "type": "Tablet",
+      "prescriptionRequired": true,
+      "usedFor_en": "Improves blood microcirculation in the inner ear to treat spinning vertigo and Meniere's disease.",
+      "usedFor_hi": "कान के अंदरूनी हिस्से में खून का संचार बढ़ाकर चक्कर आने (वर्टिगो) को रोकने के लिए।",
+      "howToTake_en": "Take 1 tablet after meals with water 2 to 3 times a day as prescribed.",
+      "howToTake_hi": "भोजन के बाद 1 गोली पानी से दिन में 2-3 बार लें।",
+      "sideEffects_en": "Mild indigestion, nausea, headache.",
+      "sideEffects_hi": "हल्का सिरदर्द या पेट में भारीपन।",
+      "warnings_en": "Patients with stomach ulcers or asthma should inform their doctor.",
+      "warnings_hi": "पेट में अल्सर या दमा के मरीज डॉक्टर की सलाह पर ही लें।",
+      "missedDose_en": "Take after your next meal.",
+      "missedDose_hi": "अगले भोजन के बाद लें।"
+    },
+    {
+      "id": "vitamin-b12",
+      "name": "Nurokind-OD",
+      "genericName": "Methylcobalamin (Active Vitamin B12) 1500mcg",
+      "strength": "1500 mcg",
+      "type": "Tablet",
+      "prescriptionRequired": false,
+      "usedFor_en": "Heals nerve damage, tingles, burning soles, and numbness in diabetic and elderly feet.",
+      "usedFor_hi": "पैरों में जलन, झनझनाहट, सुन्नपन और नसों की कमजोरी को दूर करने के लिए।",
+      "howToTake_en": "Take 1 tablet daily after breakfast or lunch with water.",
+      "howToTake_hi": "दोपहर या सुबह के खाने के बाद 1 गोली पानी के साथ लें।",
+      "sideEffects_en": "Generally very well tolerated. Rare mild diarrhea or rash.",
+      "sideEffects_hi": "सामान्यतः बहुत सुरक्षित है।",
+      "warnings_en": "Essential for vegetarians and people taking long-term Metformin for diabetes.",
+      "warnings_hi": "शाकाहारी लोगों और लंबे समय से मेटफॉर्मिन लेने वाले डायबिटीज मरीजों के लिए जरूरी है।",
+      "missedDose_en": "Take when remembered.",
+      "missedDose_hi": "याद आने पर लें।"
+    },
+    {
+      "id": "vitamin-d3-sachet",
+      "name": "Calcirol Sachet (60,000 IU)",
+      "genericName": "Cholecalciferol (Vitamin D3) 60,000 IU",
+      "strength": "60,000 IU",
+      "type": "Granules",
+      "prescriptionRequired": false,
+      "usedFor_en": "Treats severe Vitamin D deficiency, whole-body fatigue, and weakened bones.",
+      "usedFor_hi": "विटामिन डी की भारी कमी, शरीर में कमजोरी और हड्डियों के खोखलेपन को दूर करने के लिए।",
+      "howToTake_en": "Mix 1 sachet in a glass of warm milk once a WEEK (not daily!) after a rich meal.",
+      "howToTake_hi": "हफ्ते में केवल एक बार (रोजाना नहीं!) एक गिलास गर्म दूध में घोलकर पिएं।",
+      "sideEffects_en": "Safe when taken weekly. Excessive daily intake can cause hypercalcemia.",
+      "sideEffects_hi": "हफ्ते में एक बार लेने पर सुरक्षित है; रोज लेने से नुकसान हो सकता है।",
+      "warnings_en": "Do not take daily. Take once a week for 8-12 weeks only as directed.",
+      "warnings_hi": "इसे रोज न लें। केवल हफ्ते में एक बार ही लें।",
+      "missedDose_en": "Take on the next available day, then resume weekly schedule.",
+      "missedDose_hi": "अगले दिन ले लें।"
+    }
+  ],
+  "drug_interactions": [
+    {
+      "med1": "aspirin-75",
+      "med2": "ibuprofen-400",
+      "severity": "high",
+      "warning_en": "Aspirin + Ibuprofen / Painkillers: High risk of severe stomach bleeding and ulcers. Ibuprofen can also cancel out Aspirin's heart-protective effect.",
+      "warning_hi": "एस्पिरिन + दर्द की दवा (इबुप्रोफेन): पेट में अल्सर और खून बहने का भारी खतरा। यह एस्पिरिन के दिल की सुरक्षा वाले असर को भी खत्म कर सकती है।"
+    },
+    {
+      "med1": "amlodipine-5",
+      "med2": "atorvastatin-10",
+      "severity": "medium",
+      "warning_en": "Amlodipine + High-dose Atorvastatin: Amlodipine increases blood levels of Atorvastatin, which can cause muscle soreness or weakness.",
+      "warning_hi": "एम्लोडिपिन + एटोरवास्टेटिन: मांसपेशियों में दर्द और कमजोरी बढ़ सकती है। खुराक की डॉक्टर से समीक्षा कराएं।"
+    },
+    {
+      "med1": "telmisartan-40",
+      "med2": "losartan-50",
+      "severity": "high",
+      "warning_en": "Two ARBs together (Telmisartan + Losartan): Never combine two blood pressure medicines of the same class; causes dangerously low blood pressure and kidney shutdown.",
+      "warning_hi": "दो एक जैसी बीपी की दवाएं साथ में न लें; इससे बीपी बहुत गिर सकता है और किडनी पर बुरा असर पड़ता है।"
+    },
+    {
+      "med1": "metformin-500",
+      "med2": "glimepiride-1",
+      "severity": "medium",
+      "warning_en": "Metformin + Glimepiride: Both lower blood sugar. Ensure you do not skip meals to prevent sudden trembling low sugar (hypoglycemia).",
+      "warning_hi": "मेटफॉर्मिन + ग्लाइमेपिराइड: दोनों शुगर कम करती हैं। अचानक लो शुगर (कंपकंपी, पसीना) से बचने के लिए समय पर खाना जरूर खाएं।"
+    },
+    {
+      "med1": "antacid-gel",
+      "med2": "nitrofurantoin-100",
+      "severity": "high",
+      "warning_en": "Antacid Gel + Antibiotic: Antacids bind to antibiotics in the stomach and stop them from being absorbed into your body. Maintain at least 2 hours gap.",
+      "warning_hi": "एंटासिड सिरप + एंटीबायोटिक: सिरप दवा को सोखने से रोकता है। दोनों के बीच कम से कम 2 घंटे का अंतर रखें।"
+    },
+    {
+      "med1": "aspirin-75",
+      "med2": "clopidogrel-75",
+      "severity": "medium",
+      "warning_en": "Dual Blood Thinners (Aspirin + Clopidogrel): Often prescribed together after heart stents, but increases bruising and bleeding risk. Watch for dark stools or nosebleeds.",
+      "warning_hi": "दोहरी खून पतली करने वाली दवा: दिल के स्टेंट के बाद दी जाती है, लेकिन खून बहने का खतरा रहता है। काले मल या नाक से खून आने पर डॉक्टर को बताएं।"
+    }
+  ]
+}

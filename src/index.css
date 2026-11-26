@@ -1,0 +1,284 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Accessibility Variables & Senior-Friendly Typography */
+:root {
+  --app-font-size: 22px;
+  --app-line-height: 1.6;
+  --brand: #1D9E75;
+  --coral: #E86A6A;
+  --highlight: #F0A44B;
+}
+
+/* Font Size Scaling Classes (Triggered by A+ / A- buttons) */
+html.text-size-normal {
+  font-size: 22px;
+}
+
+html.text-size-large {
+  font-size: 26px;
+}
+
+html.text-size-xlarge {
+  font-size: 30px;
+}
+
+body {
+  font-size: 22px;
+  line-height: 1.6;
+  font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Hindi text uses Noto Sans Devanagari */
+:lang(hi), html[lang="hi"], html[lang="hi"] body, [lang="hi"] {
+  font-family: 'Noto Sans Devanagari', 'Atkinson Hyperlegible', Arial, sans-serif;
+}
+
+/* Headings set to 32px */
+h1, h2 {
+  font-size: 32px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+/* Buttons set to 24px bold */
+button {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* 1. WARM HIGH CONTRAST THEME (Default) */
+html.theme-warm body {
+  background-color: #FFFDF9;
+  color: #0F172A;
+}
+
+/* 2. DARK HIGH CONTRAST THEME */
+html.theme-dark body {
+  background-color: #0B0F19;
+  color: #F8FAFC;
+}
+
+/* 3. ULTRA HIGH CONTRAST (Yellow on Deep Black) */
+html.theme-contrast body {
+  background-color: #000000;
+  color: #FFE600;
+}
+
+/* Accessibility Focus States */
+button:focus-visible, a:focus-visible, input:focus-visible {
+  outline: 4px solid #F0A44B;
+  outline-offset: 3px;
+}
+
+/* Minimum Touch Target Enforcement */
+.touch-target {
+  min-height: 56px;
+  min-width: 56px;
+}
+
+/* Tactile Micro-Interactions on Interactive Elements */
+button:active:not(:disabled), .interactive-tap:active {
+  transform: scale(0.97);
+  transition: transform 120ms ease;
+}
+
+/* Smooth Card Hover Lift */
+.card-hover-lift {
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+.card-hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+/* Custom Scrollbar for Elderly Readability */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+  border-radius: 5px;
+}
+
+/* -------------------------------------------------------------
+   CALM MODE & PREFERS-REDUCED-MOTION (Disables all motion)
+------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html.calm-mode *, html.calm-mode *::before, html.calm-mode *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* -------------------------------------------------------------
+   GENTLE ANIMATIONS (Slow, reassuring, zero rapid flashing)
+------------------------------------------------------------- */
+
+/* 1. Laser / Scan line moving across medicine strip */
+@keyframes scan-laser {
+  0% {
+    top: 5%;
+    opacity: 0.8;
+  }
+  50% {
+    top: 92%;
+    opacity: 1;
+  }
+  100% {
+    top: 5%;
+    opacity: 0.8;
+  }
+}
+
+.animate-scan-laser {
+  animation: scan-laser 2.4s infinite ease-in-out;
+}
+
+/* 2. Gentle corner frame pulse — now brand teal */
+@keyframes corner-bracket-pulse {
+  0%, 100% {
+    border-color: rgba(29, 158, 117, 0.85);
+    transform: scale(1);
+  }
+  50% {
+    border-color: rgba(29, 158, 117, 1);
+    transform: scale(1.015);
+  }
+}
+
+.animate-bracket-pulse {
+  animation: corner-bracket-pulse 2.2s infinite ease-in-out;
+}
+
+/* 3. Red flag emergency border pulse — coral */
+@keyframes red-flag-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(232, 106, 106, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(232, 106, 106, 0);
+  }
+}
+
+.animate-red-flag-glow {
+  animation: red-flag-glow 2s infinite ease-in-out;
+}
+
+/* 4. Warm gentle pulse for voice & assistant */
+@keyframes elder-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 0.9;
+  }
+}
+
+.animate-elder-pulse {
+  animation: elder-pulse 2s infinite ease-in-out;
+}
+
+/* 5. Staggered fade and slide up */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-reveal-1 {
+  animation: reveal-up 350ms ease forwards;
+}
+.animate-reveal-2 {
+  animation: reveal-up 350ms 150ms ease forwards;
+  opacity: 0;
+}
+.animate-reveal-3 {
+  animation: reveal-up 350ms 300ms ease forwards;
+  opacity: 0;
+}
+.animate-reveal-4 {
+  animation: reveal-up 350ms 450ms ease forwards;
+  opacity: 0;
+}
+
+/* 6. Confetti pop celebration for taken dose */
+@keyframes confetti-pop {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-celebrate {
+  animation: confetti-pop 400ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* 7. Gentle orange glow for missed doses */
+@keyframes missed-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(240, 164, 75, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(240, 164, 75, 0);
+  }
+}
+
+.animate-missed-glow {
+  animation: missed-glow 2s infinite ease-in-out;
+}
+
+/* 8. Progress ring animation */
+@keyframes progress-dash {
+  0% {
+    stroke-dashoffset: 283;
+  }
+}
+
+.animate-progress-ring {
+  animation: progress-dash 1s ease-out forwards;
+}
+
+/* 9. Pulsing scan frame — teal */
+@keyframes scan-frame-pulse {
+  0%, 100% {
+    border-color: rgba(29, 158, 117, 0.7);
+    box-shadow: 0 0 0 0 rgba(29, 158, 117, 0.3);
+  }
+  50% {
+    border-color: rgba(29, 158, 117, 1);
+    box-shadow: 0 0 12px 4px rgba(29, 158, 117, 0.15);
+  }
+}
+
+.animate-scan-frame {
+  animation: scan-frame-pulse 2s infinite ease-in-out;
+}
